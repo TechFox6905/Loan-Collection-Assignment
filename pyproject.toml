@@ -1,13 +1,27 @@
 [project]
 name = "call-analyzer"
 version = "0.1.0"
-description = "Add your description here"
+description = "Loan collection conversation analysis for profanity and compliance violation detection."
 readme = "README.md"
 authors = [
     { name = "Prathamesh", email = "prathamesh.gharat07@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "google-genai>=1.0.0",
+    "joblib>=1.4.0",
+    "matplotlib>=3.9.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "pydantic>=2.7.0",
+    "scikit-learn>=1.5.0",
+    "streamlit>=1.38.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
 
 [project.scripts]
 call-analyzer = "call_analyzer:main"

@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Environment & secrets (never commit API keys)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
