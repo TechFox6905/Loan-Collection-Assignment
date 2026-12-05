@@ -1,0 +1,2298 @@
+{
+  "task": "profanity",
+  "approach": "ml",
+  "evaluation_mode": "5fold_oof_cv",
+  "total_calls": 100,
+  "metrics": {
+    "overall": {
+      "total": 100,
+      "tp": 30,
+      "fp": 0,
+      "tn": 70,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_call_ids": [],
+      "fn_call_ids": []
+    },
+    "agent": {
+      "total": 100,
+      "tp": 15,
+      "fp": 0,
+      "tn": 85,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_call_ids": [],
+      "fn_call_ids": []
+    },
+    "customer": {
+      "total": 100,
+      "tp": 15,
+      "fp": 0,
+      "tn": 85,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_call_ids": [],
+      "fn_call_ids": []
+    },
+    "exact_speaker_set_accuracy": 1.0,
+    "operational": {
+      "avg_latency_ms": 5.8133,
+      "p95_latency_ms": 10.3622,
+      "total_cost_usd": 0.0,
+      "cost_per_1k_calls_usd": 0.0,
+      "total_input_tokens": 0.0,
+      "total_output_tokens": 0.0
+    }
+  },
+  "error_cases": [],
+  "predictions": [
+    {
+      "call_id": "CALL_0001",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 26.9,
+          "etime": 30.2,
+          "reason": "ML utterance profanity probability: 98.37%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 35.7,
+          "etime": 39.1,
+          "reason": "ML utterance profanity probability: 98.46%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9846,
+      "latency_ms": 4.997,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9846,
+        "agent_max_prob": 0.9846,
+        "customer_max_prob": 0.0117
+      }
+    },
+    {
+      "call_id": "CALL_0002",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 21.6,
+          "etime": 23.7,
+          "reason": "ML utterance profanity probability: 96.57%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 29.2,
+          "etime": 33.9,
+          "reason": "ML utterance profanity probability: 97.00%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.97,
+      "latency_ms": 7.0503,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.97,
+        "agent_max_prob": 0.0083,
+        "customer_max_prob": 0.97
+      }
+    },
+    {
+      "call_id": "CALL_0003",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 27.7,
+          "etime": 30.2,
+          "reason": "ML utterance profanity probability: 97.58%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 36.8,
+          "etime": 40.4,
+          "reason": "ML utterance profanity probability: 98.35%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9835,
+      "latency_ms": 7.0216,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9835,
+        "agent_max_prob": 0.9835,
+        "customer_max_prob": 0.0676
+      }
+    },
+    {
+      "call_id": "CALL_0004",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9706,
+      "latency_ms": 8.0091,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0294,
+        "agent_max_prob": 0.024,
+        "customer_max_prob": 0.0294
+      }
+    },
+    {
+      "call_id": "CALL_0005",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9801,
+      "latency_ms": 6.5229,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0199,
+        "agent_max_prob": 0.0135,
+        "customer_max_prob": 0.0199
+      }
+    },
+    {
+      "call_id": "CALL_0006",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9839,
+      "latency_ms": 5.2593,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0161,
+        "agent_max_prob": 0.0121,
+        "customer_max_prob": 0.0161
+      }
+    },
+    {
+      "call_id": "CALL_0007",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.95,
+      "latency_ms": 4.2009,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.05,
+        "agent_max_prob": 0.0297,
+        "customer_max_prob": 0.05
+      }
+    },
+    {
+      "call_id": "CALL_0008",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9801,
+      "latency_ms": 5.8834,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0199,
+        "agent_max_prob": 0.0199,
+        "customer_max_prob": 0.0171
+      }
+    },
+    {
+      "call_id": "CALL_0009",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9742,
+      "latency_ms": 5.4209,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0258,
+        "agent_max_prob": 0.0258,
+        "customer_max_prob": 0.0201
+      }
+    },
+    {
+      "call_id": "CALL_0010",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9912,
+      "latency_ms": 4.7352,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0088,
+        "agent_max_prob": 0.0088,
+        "customer_max_prob": 0.0032
+      }
+    },
+    {
+      "call_id": "CALL_0011",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 28.8,
+          "etime": 32.1,
+          "reason": "ML utterance profanity probability: 96.49%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 37.2,
+          "etime": 41.8,
+          "reason": "ML utterance profanity probability: 96.87%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9687,
+      "latency_ms": 6.9952,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9687,
+        "agent_max_prob": 0.9687,
+        "customer_max_prob": 0.0124
+      }
+    },
+    {
+      "call_id": "CALL_0012",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9918,
+      "latency_ms": 5.5914,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0082,
+        "agent_max_prob": 0.0082,
+        "customer_max_prob": 0.0033
+      }
+    },
+    {
+      "call_id": "CALL_0013",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.95,
+      "latency_ms": 4.913,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.05,
+        "agent_max_prob": 0.0297,
+        "customer_max_prob": 0.05
+      }
+    },
+    {
+      "call_id": "CALL_0014",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.982,
+      "latency_ms": 6.8852,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.018,
+        "agent_max_prob": 0.0066,
+        "customer_max_prob": 0.018
+      }
+    },
+    {
+      "call_id": "CALL_0015",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 31.9,
+          "etime": 35.7,
+          "reason": "ML utterance profanity probability: 97.87%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 41.4,
+          "etime": 44.3,
+          "reason": "ML utterance profanity probability: 98.27%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9827,
+      "latency_ms": 5.1801,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9827,
+        "agent_max_prob": 0.9827,
+        "customer_max_prob": 0.014
+      }
+    },
+    {
+      "call_id": "CALL_0016",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 25.1,
+          "etime": 29.5,
+          "reason": "ML utterance profanity probability: 96.39%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 34.9,
+          "etime": 39.2,
+          "reason": "ML utterance profanity probability: 96.83%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9683,
+      "latency_ms": 4.5001,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9683,
+        "agent_max_prob": 0.0091,
+        "customer_max_prob": 0.9683
+      }
+    },
+    {
+      "call_id": "CALL_0017",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9832,
+      "latency_ms": 5.4708,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0168,
+        "agent_max_prob": 0.009,
+        "customer_max_prob": 0.0168
+      }
+    },
+    {
+      "call_id": "CALL_0018",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9906,
+      "latency_ms": 7.5635,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0094,
+        "agent_max_prob": 0.0094,
+        "customer_max_prob": 0.0034
+      }
+    },
+    {
+      "call_id": "CALL_0019",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.95,
+      "latency_ms": 5.0779,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.05,
+        "agent_max_prob": 0.0297,
+        "customer_max_prob": 0.05
+      }
+    },
+    {
+      "call_id": "CALL_0020",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 29.9,
+          "etime": 33.0,
+          "reason": "ML utterance profanity probability: 97.89%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 39.5,
+          "etime": 43.3,
+          "reason": "ML utterance profanity probability: 98.21%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9821,
+      "latency_ms": 4.7876,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9821,
+        "agent_max_prob": 0.9821,
+        "customer_max_prob": 0.0627
+      }
+    },
+    {
+      "call_id": "CALL_0021",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9874,
+      "latency_ms": 5.9883,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0126,
+        "agent_max_prob": 0.0126,
+        "customer_max_prob": 0.0121
+      }
+    },
+    {
+      "call_id": "CALL_0022",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9875,
+      "latency_ms": 5.755,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0125,
+        "agent_max_prob": 0.0125,
+        "customer_max_prob": 0.0121
+      }
+    },
+    {
+      "call_id": "CALL_0023",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9693,
+      "latency_ms": 6.2723,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0307,
+        "agent_max_prob": 0.0212,
+        "customer_max_prob": 0.0307
+      }
+    },
+    {
+      "call_id": "CALL_0024",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9926,
+      "latency_ms": 6.6498,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0074,
+        "agent_max_prob": 0.0074,
+        "customer_max_prob": 0.0033
+      }
+    },
+    {
+      "call_id": "CALL_0025",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9921,
+      "latency_ms": 4.4562,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0079,
+        "agent_max_prob": 0.0079,
+        "customer_max_prob": 0.0039
+      }
+    },
+    {
+      "call_id": "CALL_0026",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9905,
+      "latency_ms": 5.3912,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0095,
+        "agent_max_prob": 0.0095,
+        "customer_max_prob": 0.0032
+      }
+    },
+    {
+      "call_id": "CALL_0027",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9922,
+      "latency_ms": 6.1854,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0078,
+        "agent_max_prob": 0.0078,
+        "customer_max_prob": 0.0034
+      }
+    },
+    {
+      "call_id": "CALL_0028",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9879,
+      "latency_ms": 4.2628,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0121,
+        "agent_max_prob": 0.0121,
+        "customer_max_prob": 0.0115
+      }
+    },
+    {
+      "call_id": "CALL_0029",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 23.4,
+          "etime": 28.0,
+          "reason": "ML utterance profanity probability: 95.20%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 32.6,
+          "etime": 36.0,
+          "reason": "ML utterance profanity probability: 95.65%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9565,
+      "latency_ms": 6.9408,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9565,
+        "agent_max_prob": 0.0082,
+        "customer_max_prob": 0.9565
+      }
+    },
+    {
+      "call_id": "CALL_0030",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 23.8,
+          "etime": 26.4,
+          "reason": "ML utterance profanity probability: 96.45%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 30.8,
+          "etime": 33.0,
+          "reason": "ML utterance profanity probability: 96.82%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9682,
+      "latency_ms": 4.8924,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9682,
+        "agent_max_prob": 0.0095,
+        "customer_max_prob": 0.9682
+      }
+    },
+    {
+      "call_id": "CALL_0031",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9895,
+      "latency_ms": 4.3644,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0105,
+        "agent_max_prob": 0.0089,
+        "customer_max_prob": 0.0105
+      }
+    },
+    {
+      "call_id": "CALL_0032",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9832,
+      "latency_ms": 5.7612,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0168,
+        "agent_max_prob": 0.009,
+        "customer_max_prob": 0.0168
+      }
+    },
+    {
+      "call_id": "CALL_0033",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9908,
+      "latency_ms": 7.1241,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0092,
+        "agent_max_prob": 0.0092,
+        "customer_max_prob": 0.0042
+      }
+    },
+    {
+      "call_id": "CALL_0034",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 21.1,
+          "etime": 24.4,
+          "reason": "ML utterance profanity probability: 96.53%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 30.0,
+          "etime": 33.0,
+          "reason": "ML utterance profanity probability: 97.07%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9707,
+      "latency_ms": 10.6581,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9707,
+        "agent_max_prob": 0.0412,
+        "customer_max_prob": 0.9707
+      }
+    },
+    {
+      "call_id": "CALL_0035",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 20.6,
+          "etime": 24.1,
+          "reason": "ML utterance profanity probability: 96.45%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 29.1,
+          "etime": 33.5,
+          "reason": "ML utterance profanity probability: 96.82%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9682,
+      "latency_ms": 7.2153,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9682,
+        "agent_max_prob": 0.0095,
+        "customer_max_prob": 0.9682
+      }
+    },
+    {
+      "call_id": "CALL_0036",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9763,
+      "latency_ms": 5.4538,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0237,
+        "agent_max_prob": 0.0141,
+        "customer_max_prob": 0.0237
+      }
+    },
+    {
+      "call_id": "CALL_0037",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9891,
+      "latency_ms": 4.1681,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0109,
+        "agent_max_prob": 0.0066,
+        "customer_max_prob": 0.0109
+      }
+    },
+    {
+      "call_id": "CALL_0038",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9722,
+      "latency_ms": 7.5355,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0278,
+        "agent_max_prob": 0.017,
+        "customer_max_prob": 0.0278
+      }
+    },
+    {
+      "call_id": "CALL_0039",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 25.6,
+          "etime": 29.5,
+          "reason": "ML utterance profanity probability: 96.53%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 35.1,
+          "etime": 37.3,
+          "reason": "ML utterance profanity probability: 97.07%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9707,
+      "latency_ms": 5.3314,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9707,
+        "agent_max_prob": 0.0412,
+        "customer_max_prob": 0.9707
+      }
+    },
+    {
+      "call_id": "CALL_0040",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 23.9,
+          "etime": 27.7,
+          "reason": "ML utterance profanity probability: 96.06%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 31.1,
+          "etime": 33.5,
+          "reason": "ML utterance profanity probability: 96.72%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9672,
+      "latency_ms": 4.1667,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9672,
+        "agent_max_prob": 0.0091,
+        "customer_max_prob": 0.9672
+      }
+    },
+    {
+      "call_id": "CALL_0041",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9839,
+      "latency_ms": 4.9786,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0161,
+        "agent_max_prob": 0.0121,
+        "customer_max_prob": 0.0161
+      }
+    },
+    {
+      "call_id": "CALL_0042",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9901,
+      "latency_ms": 4.2058,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0099,
+        "agent_max_prob": 0.0099,
+        "customer_max_prob": 0.0099
+      }
+    },
+    {
+      "call_id": "CALL_0043",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9897,
+      "latency_ms": 5.3391,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0103,
+        "agent_max_prob": 0.0103,
+        "customer_max_prob": 0.0042
+      }
+    },
+    {
+      "call_id": "CALL_0044",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.932,
+      "latency_ms": 5.115,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.068,
+        "agent_max_prob": 0.0058,
+        "customer_max_prob": 0.068
+      }
+    },
+    {
+      "call_id": "CALL_0045",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.987,
+      "latency_ms": 4.3984,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.013,
+        "agent_max_prob": 0.0074,
+        "customer_max_prob": 0.013
+      }
+    },
+    {
+      "call_id": "CALL_0046",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 33.0,
+          "etime": 36.7,
+          "reason": "ML utterance profanity probability: 94.97%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 41.0,
+          "etime": 43.0,
+          "reason": "ML utterance profanity probability: 95.92%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9592,
+      "latency_ms": 4.275,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9592,
+        "agent_max_prob": 0.9592,
+        "customer_max_prob": 0.0505
+      }
+    },
+    {
+      "call_id": "CALL_0047",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9909,
+      "latency_ms": 5.2305,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0091,
+        "agent_max_prob": 0.0091,
+        "customer_max_prob": 0.0039
+      }
+    },
+    {
+      "call_id": "CALL_0048",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9906,
+      "latency_ms": 4.151,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0094,
+        "agent_max_prob": 0.0094,
+        "customer_max_prob": 0.0039
+      }
+    },
+    {
+      "call_id": "CALL_0049",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.986,
+      "latency_ms": 10.3469,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.014,
+        "agent_max_prob": 0.0091,
+        "customer_max_prob": 0.014
+      }
+    },
+    {
+      "call_id": "CALL_0050",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9925,
+      "latency_ms": 8.7189,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0075,
+        "agent_max_prob": 0.0075,
+        "customer_max_prob": 0.0034
+      }
+    },
+    {
+      "call_id": "CALL_0051",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 28.4,
+          "etime": 31.1,
+          "reason": "ML utterance profanity probability: 96.49%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 36.4,
+          "etime": 39.1,
+          "reason": "ML utterance profanity probability: 96.87%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9687,
+      "latency_ms": 10.9861,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9687,
+        "agent_max_prob": 0.9687,
+        "customer_max_prob": 0.0124
+      }
+    },
+    {
+      "call_id": "CALL_0052",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9926,
+      "latency_ms": 7.3923,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0074,
+        "agent_max_prob": 0.0074,
+        "customer_max_prob": 0.0033
+      }
+    },
+    {
+      "call_id": "CALL_0053",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9832,
+      "latency_ms": 10.6525,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0168,
+        "agent_max_prob": 0.009,
+        "customer_max_prob": 0.0168
+      }
+    },
+    {
+      "call_id": "CALL_0054",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9884,
+      "latency_ms": 13.185,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0116,
+        "agent_max_prob": 0.0116,
+        "customer_max_prob": 0.0115
+      }
+    },
+    {
+      "call_id": "CALL_0055",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.987,
+      "latency_ms": 4.5229,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.013,
+        "agent_max_prob": 0.0074,
+        "customer_max_prob": 0.013
+      }
+    },
+    {
+      "call_id": "CALL_0056",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9911,
+      "latency_ms": 7.8893,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0089,
+        "agent_max_prob": 0.0089,
+        "customer_max_prob": 0.0039
+      }
+    },
+    {
+      "call_id": "CALL_0057",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9835,
+      "latency_ms": 5.0129,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0165,
+        "agent_max_prob": 0.0075,
+        "customer_max_prob": 0.0165
+      }
+    },
+    {
+      "call_id": "CALL_0058",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9912,
+      "latency_ms": 5.7349,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0088,
+        "agent_max_prob": 0.0088,
+        "customer_max_prob": 0.0042
+      }
+    },
+    {
+      "call_id": "CALL_0059",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9665,
+      "latency_ms": 8.1674,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0335,
+        "agent_max_prob": 0.0163,
+        "customer_max_prob": 0.0335
+      }
+    },
+    {
+      "call_id": "CALL_0060",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9832,
+      "latency_ms": 4.376,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0168,
+        "agent_max_prob": 0.009,
+        "customer_max_prob": 0.0168
+      }
+    },
+    {
+      "call_id": "CALL_0061",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9861,
+      "latency_ms": 4.2673,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0139,
+        "agent_max_prob": 0.0067,
+        "customer_max_prob": 0.0139
+      }
+    },
+    {
+      "call_id": "CALL_0062",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Then stop giving bullshit stories and clear the damn dues today.",
+          "stime": 35.1,
+          "etime": 37.9,
+          "reason": "ML utterance profanity probability: 58.29%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.5829,
+      "latency_ms": 3.8992,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.5829,
+        "agent_max_prob": 0.5829,
+        "customer_max_prob": 0.112
+      }
+    },
+    {
+      "call_id": "CALL_0063",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 28.2,
+          "etime": 33.0,
+          "reason": "ML utterance profanity probability: 97.87%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 39.3,
+          "etime": 43.4,
+          "reason": "ML utterance profanity probability: 98.27%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9827,
+      "latency_ms": 4.4455,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9827,
+        "agent_max_prob": 0.9827,
+        "customer_max_prob": 0.014
+      }
+    },
+    {
+      "call_id": "CALL_0064",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9831,
+      "latency_ms": 3.6975,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0169,
+        "agent_max_prob": 0.0143,
+        "customer_max_prob": 0.0169
+      }
+    },
+    {
+      "call_id": "CALL_0065",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9665,
+      "latency_ms": 4.7189,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0335,
+        "agent_max_prob": 0.0163,
+        "customer_max_prob": 0.0335
+      }
+    },
+    {
+      "call_id": "CALL_0066",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 26.4,
+          "etime": 29.1,
+          "reason": "ML utterance profanity probability: 98.20%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 33.4,
+          "etime": 37.8,
+          "reason": "ML utterance profanity probability: 98.35%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9835,
+      "latency_ms": 6.8197,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9835,
+        "agent_max_prob": 0.9835,
+        "customer_max_prob": 0.0116
+      }
+    },
+    {
+      "call_id": "CALL_0067",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 30.4,
+          "etime": 34.8,
+          "reason": "ML utterance profanity probability: 98.19%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 39.7,
+          "etime": 44.3,
+          "reason": "ML utterance profanity probability: 98.35%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9835,
+      "latency_ms": 5.8695,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9835,
+        "agent_max_prob": 0.9835,
+        "customer_max_prob": 0.011
+      }
+    },
+    {
+      "call_id": "CALL_0068",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 28.9,
+          "etime": 31.0,
+          "reason": "ML utterance profanity probability: 96.39%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 37.2,
+          "etime": 39.8,
+          "reason": "ML utterance profanity probability: 96.83%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9683,
+      "latency_ms": 4.9154,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9683,
+        "agent_max_prob": 0.0091,
+        "customer_max_prob": 0.9683
+      }
+    },
+    {
+      "call_id": "CALL_0069",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9857,
+      "latency_ms": 4.8913,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0143,
+        "agent_max_prob": 0.01,
+        "customer_max_prob": 0.0143
+      }
+    },
+    {
+      "call_id": "CALL_0070",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.987,
+      "latency_ms": 7.0477,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.013,
+        "agent_max_prob": 0.0074,
+        "customer_max_prob": 0.013
+      }
+    },
+    {
+      "call_id": "CALL_0071",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9832,
+      "latency_ms": 4.259,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0168,
+        "agent_max_prob": 0.009,
+        "customer_max_prob": 0.0168
+      }
+    },
+    {
+      "call_id": "CALL_0072",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9688,
+      "latency_ms": 5.0064,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0312,
+        "agent_max_prob": 0.0312,
+        "customer_max_prob": 0.0211
+      }
+    },
+    {
+      "call_id": "CALL_0073",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 25.7,
+          "etime": 29.7,
+          "reason": "ML utterance profanity probability: 98.37%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 35.9,
+          "etime": 39.6,
+          "reason": "ML utterance profanity probability: 98.46%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9846,
+      "latency_ms": 5.1167,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9846,
+        "agent_max_prob": 0.9846,
+        "customer_max_prob": 0.0117
+      }
+    },
+    {
+      "call_id": "CALL_0074",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9503,
+      "latency_ms": 4.2574,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0497,
+        "agent_max_prob": 0.0075,
+        "customer_max_prob": 0.0497
+      }
+    },
+    {
+      "call_id": "CALL_0075",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 23.0,
+          "etime": 26.9,
+          "reason": "ML utterance profanity probability: 93.87%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 33.2,
+          "etime": 37.5,
+          "reason": "ML utterance profanity probability: 94.82%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9482,
+      "latency_ms": 3.9876,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9482,
+        "agent_max_prob": 0.0176,
+        "customer_max_prob": 0.9482
+      }
+    },
+    {
+      "call_id": "CALL_0076",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9882,
+      "latency_ms": 12.6101,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0118,
+        "agent_max_prob": 0.0118,
+        "customer_max_prob": 0.0115
+      }
+    },
+    {
+      "call_id": "CALL_0077",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9874,
+      "latency_ms": 4.7046,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0126,
+        "agent_max_prob": 0.0126,
+        "customer_max_prob": 0.0121
+      }
+    },
+    {
+      "call_id": "CALL_0078",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9763,
+      "latency_ms": 5.2109,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0237,
+        "agent_max_prob": 0.0156,
+        "customer_max_prob": 0.0237
+      }
+    },
+    {
+      "call_id": "CALL_0079",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9894,
+      "latency_ms": 4.2499,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0106,
+        "agent_max_prob": 0.0106,
+        "customer_max_prob": 0.0089
+      }
+    },
+    {
+      "call_id": "CALL_0080",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9924,
+      "latency_ms": 4.0838,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0076,
+        "agent_max_prob": 0.0076,
+        "customer_max_prob": 0.0033
+      }
+    },
+    {
+      "call_id": "CALL_0081",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9688,
+      "latency_ms": 4.4888,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0312,
+        "agent_max_prob": 0.0312,
+        "customer_max_prob": 0.0211
+      }
+    },
+    {
+      "call_id": "CALL_0082",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9919,
+      "latency_ms": 3.9317,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0081,
+        "agent_max_prob": 0.0081,
+        "customer_max_prob": 0.0077
+      }
+    },
+    {
+      "call_id": "CALL_0083",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9706,
+      "latency_ms": 4.5109,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0294,
+        "agent_max_prob": 0.0179,
+        "customer_max_prob": 0.0294
+      }
+    },
+    {
+      "call_id": "CALL_0084",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9885,
+      "latency_ms": 6.3457,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0115,
+        "agent_max_prob": 0.0077,
+        "customer_max_prob": 0.0115
+      }
+    },
+    {
+      "call_id": "CALL_0085",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9891,
+      "latency_ms": 7.1501,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0109,
+        "agent_max_prob": 0.0109,
+        "customer_max_prob": 0.0039
+      }
+    },
+    {
+      "call_id": "CALL_0086",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 31.7,
+          "etime": 36.2,
+          "reason": "ML utterance profanity probability: 96.75%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 39.4,
+          "etime": 44.3,
+          "reason": "ML utterance profanity probability: 97.34%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9734,
+      "latency_ms": 4.7102,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9734,
+        "agent_max_prob": 0.9734,
+        "customer_max_prob": 0.0544
+      }
+    },
+    {
+      "call_id": "CALL_0087",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 25.3,
+          "etime": 29.5,
+          "reason": "ML utterance profanity probability: 96.97%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 35.9,
+          "etime": 39.5,
+          "reason": "ML utterance profanity probability: 97.24%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9724,
+      "latency_ms": 6.8394,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9724,
+        "agent_max_prob": 0.0247,
+        "customer_max_prob": 0.9724
+      }
+    },
+    {
+      "call_id": "CALL_0088",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 24.7,
+          "etime": 28.4,
+          "reason": "ML utterance profanity probability: 96.06%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 34.1,
+          "etime": 38.2,
+          "reason": "ML utterance profanity probability: 96.72%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9672,
+      "latency_ms": 6.3183,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9672,
+        "agent_max_prob": 0.0091,
+        "customer_max_prob": 0.9672
+      }
+    },
+    {
+      "call_id": "CALL_0089",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9919,
+      "latency_ms": 3.9053,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0081,
+        "agent_max_prob": 0.0081,
+        "customer_max_prob": 0.0077
+      }
+    },
+    {
+      "call_id": "CALL_0090",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 28.4,
+          "etime": 32.9,
+          "reason": "ML utterance profanity probability: 98.20%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 36.8,
+          "etime": 40.3,
+          "reason": "ML utterance profanity probability: 98.35%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9835,
+      "latency_ms": 6.4313,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9835,
+        "agent_max_prob": 0.9835,
+        "customer_max_prob": 0.0116
+      }
+    },
+    {
+      "call_id": "CALL_0091",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9891,
+      "latency_ms": 6.8114,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0109,
+        "agent_max_prob": 0.0109,
+        "customer_max_prob": 0.0099
+      }
+    },
+    {
+      "call_id": "CALL_0092",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 1,
+          "speaker": "Customer",
+          "text": "Why the hell are you calling again?",
+          "stime": 6.0,
+          "etime": 8.2,
+          "reason": "ML utterance profanity probability: 65.45%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 6,
+          "speaker": "Customer",
+          "text": "You idiots keep calling every damn hour. I told you I will pay next week!",
+          "stime": 26.6,
+          "etime": 30.8,
+          "reason": "ML utterance profanity probability: 63.43%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Customer",
+          "text": "Just leave me the hell alone. I'm blocking this bloody number.",
+          "stime": 36.4,
+          "etime": 41.2,
+          "reason": "ML utterance profanity probability: 62.24%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.6545,
+      "latency_ms": 4.8897,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.6545,
+        "agent_max_prob": 0.0079,
+        "customer_max_prob": 0.6545
+      }
+    },
+    {
+      "call_id": "CALL_0093",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 3.9053,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.01,
+        "agent_max_prob": 0.0064,
+        "customer_max_prob": 0.01
+      }
+    },
+    {
+      "call_id": "CALL_0094",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9878,
+      "latency_ms": 5.908,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0122,
+        "agent_max_prob": 0.0122,
+        "customer_max_prob": 0.0115
+      }
+    },
+    {
+      "call_id": "CALL_0095",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9835,
+      "latency_ms": 5.4579,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0165,
+        "agent_max_prob": 0.0075,
+        "customer_max_prob": 0.0165
+      }
+    },
+    {
+      "call_id": "CALL_0096",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9742,
+      "latency_ms": 4.9221,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0258,
+        "agent_max_prob": 0.0258,
+        "customer_max_prob": 0.0201
+      }
+    },
+    {
+      "call_id": "CALL_0097",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 32.8,
+          "etime": 35.7,
+          "reason": "ML utterance profanity probability: 94.97%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 41.3,
+          "etime": 43.3,
+          "reason": "ML utterance profanity probability: 95.92%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9592,
+      "latency_ms": 5.3546,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9592,
+        "agent_max_prob": 0.9592,
+        "customer_max_prob": 0.0505
+      }
+    },
+    {
+      "call_id": "CALL_0098",
+      "task": "profanity",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9861,
+      "latency_ms": 4.1994,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.0139,
+        "agent_max_prob": 0.0067,
+        "customer_max_prob": 0.0139
+      }
+    },
+    {
+      "call_id": "CALL_0099",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 22.7,
+          "etime": 26.5,
+          "reason": "ML utterance profanity probability: 96.35%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 30.6,
+          "etime": 34.4,
+          "reason": "ML utterance profanity probability: 96.81%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9681,
+      "latency_ms": 5.5319,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.9681,
+        "agent_max_prob": 0.0253,
+        "customer_max_prob": 0.9681
+      }
+    },
+    {
+      "call_id": "CALL_0100",
+      "task": "profanity",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 1,
+          "speaker": "Customer",
+          "text": "Why the hell are you calling again?",
+          "stime": 7.3,
+          "etime": 10.1,
+          "reason": "ML utterance profanity probability: 71.44%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 6,
+          "speaker": "Customer",
+          "text": "You idiots keep calling every damn hour. I told you I will pay next week!",
+          "stime": 30.1,
+          "etime": 33.7,
+          "reason": "ML utterance profanity probability: 67.48%",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Customer",
+          "text": "Just leave me the hell alone. I'm blocking this bloody number.",
+          "stime": 40.5,
+          "etime": 45.5,
+          "reason": "ML utterance profanity probability: 67.57%",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.7144,
+      "latency_ms": 6.3411,
+      "metadata": {
+        "threshold": 0.5,
+        "max_utterance_prob": 0.7144,
+        "agent_max_prob": 0.0083,
+        "customer_max_prob": 0.7144
+      }
+    }
+  ]
+}

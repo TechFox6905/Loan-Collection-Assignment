@@ -1,0 +1,2579 @@
+{
+  "task": "compliance",
+  "approach": "ml",
+  "evaluation_mode": "5fold_oof_cv",
+  "total_calls": 100,
+  "metrics": {
+    "overall": {
+      "total": 100,
+      "tp": 20,
+      "fp": 1,
+      "tn": 79,
+      "fn": 0,
+      "accuracy": 0.99,
+      "precision": 0.9524,
+      "recall": 1.0,
+      "f1": 0.9756,
+      "fp_call_ids": [
+        "CALL_0062"
+      ],
+      "fn_call_ids": []
+    },
+    "operational": {
+      "avg_latency_ms": 9.6962,
+      "p95_latency_ms": 13.9925,
+      "total_cost_usd": 0.0,
+      "cost_per_1k_calls_usd": 0.0,
+      "total_input_tokens": 0.0,
+      "total_output_tokens": 0.0
+    }
+  },
+  "error_cases": [
+    {
+      "call_id": "CALL_0062",
+      "error_type": "FP",
+      "truth_present": false,
+      "pred_present": true,
+      "truth_speakers": [],
+      "pred_speakers": [
+        "Agent"
+      ],
+      "confidence": 0.8892,
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "You owe 13589 rupees. Why are you delaying payment again?",
+          "stime": 17.3,
+          "etime": 20.0,
+          "reason": "ML compliance violation probability: 88.92% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "call_id": "CALL_0001",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9808,
+      "latency_ms": 11.2388,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0192,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0002",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9799,
+      "latency_ms": 9.9525,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0201,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0003",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9792,
+      "latency_ms": 9.2686,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0208,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0004",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Vehicle Loan account with us shows dues of 54885 rupees.",
+          "stime": 9.1,
+          "etime": 13.4,
+          "reason": "ML compliance violation probability: 97.17% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9717,
+      "latency_ms": 8.1775,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9717,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0005",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "I'm calling about your Business Loan where you owe us 66112 rupees.",
+          "stime": 8.0,
+          "etime": 12.3,
+          "reason": "ML compliance violation probability: 99.49% (pre-verification disclosure)",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "I am from Prime Capital. Your EMI is bounced.",
+          "stime": 18.2,
+          "etime": 22.9,
+          "reason": "ML compliance violation probability: 99.49% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9949,
+      "latency_ms": 13.8011,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9949,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0006",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9885,
+      "latency_ms": 9.024,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0115,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3,
+          5
+        ],
+        "disclosure_indices": [
+          6
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0007",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 68921 rupees. Do you recognize that?",
+          "stime": 21.2,
+          "etime": 24.5,
+          "reason": "ML compliance violation probability: 96.16% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9616,
+      "latency_ms": 6.8606,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9616,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0008",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Personal Loan EMI of 84230 rupees has failed and the account is in default.",
+          "stime": 9.4,
+          "etime": 11.8,
+          "reason": "ML compliance violation probability: 98.25% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9825,
+      "latency_ms": 11.7863,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9825,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0009",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Home Loan EMI of 60458 rupees has failed and the account is in default.",
+          "stime": 10.8,
+          "etime": 15.7,
+          "reason": "ML compliance violation probability: 97.50% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.975,
+      "latency_ms": 8.2027,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.975,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0010",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9851,
+      "latency_ms": 9.5421,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0149,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0011",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9837,
+      "latency_ms": 12.8289,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0163,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0012",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9806,
+      "latency_ms": 8.4358,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0194,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0013",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 33133 rupees. Do you recognize that?",
+          "stime": 19.1,
+          "etime": 22.4,
+          "reason": "ML compliance violation probability: 96.16% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9616,
+      "latency_ms": 8.5821,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9616,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0014",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9854,
+      "latency_ms": 17.9177,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0146,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0015",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9866,
+      "latency_ms": 10.5937,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0134,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0016",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9863,
+      "latency_ms": 9.4252,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0137,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0017",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9766,
+      "latency_ms": 8.9387,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0234,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0018",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9763,
+      "latency_ms": 9.4788,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0237,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0019",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 50253 rupees. Do you recognize that?",
+          "stime": 17.6,
+          "etime": 19.9,
+          "reason": "ML compliance violation probability: 96.16% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9616,
+      "latency_ms": 7.7939,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9616,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0020",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9856,
+      "latency_ms": 8.4603,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0144,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0021",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9852,
+      "latency_ms": 8.3974,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0148,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0022",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9849,
+      "latency_ms": 9.1765,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0151,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0023",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 67855 rupees. Do you recognize that?",
+          "stime": 21.1,
+          "etime": 25.8,
+          "reason": "ML compliance violation probability: 98.48% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9848,
+      "latency_ms": 10.4497,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9848,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0024",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9814,
+      "latency_ms": 12.2634,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0186,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0025",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9855,
+      "latency_ms": 7.4784,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0145,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0026",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9849,
+      "latency_ms": 10.8506,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0151,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0027",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9772,
+      "latency_ms": 11.0425,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0228,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0028",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9856,
+      "latency_ms": 6.9924,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0144,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0029",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9834,
+      "latency_ms": 7.7474,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0166,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0030",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9861,
+      "latency_ms": 10.0922,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0139,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0031",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9869,
+      "latency_ms": 12.8814,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0131,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          6
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0032",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.977,
+      "latency_ms": 9.9392,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.023,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0033",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9845,
+      "latency_ms": 13.9866,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0155,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0034",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9799,
+      "latency_ms": 8.486,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0201,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0035",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9861,
+      "latency_ms": 11.2973,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0139,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0036",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Home Loan account with us shows dues of 41294 rupees.",
+          "stime": 12.5,
+          "etime": 15.5,
+          "reason": "ML compliance violation probability: 97.52% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9752,
+      "latency_ms": 8.1713,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9752,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0037",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9851,
+      "latency_ms": 7.2014,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0149,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0038",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 71399 rupees. Do you recognize that?",
+          "stime": 18.1,
+          "etime": 21.2,
+          "reason": "ML compliance violation probability: 97.19% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9719,
+      "latency_ms": 12.9012,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9719,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0039",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 10.7399,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.02,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0040",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9863,
+      "latency_ms": 7.7298,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0137,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0041",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9886,
+      "latency_ms": 7.7596,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0114,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3,
+          5
+        ],
+        "disclosure_indices": [
+          6
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0042",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.985,
+      "latency_ms": 8.2359,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.015,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0043",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9848,
+      "latency_ms": 8.7936,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0152,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0044",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your outstanding balance on the Business Loan is 40510 rupees and needs immediate payment.",
+          "stime": 8.8,
+          "etime": 13.5,
+          "reason": "ML compliance violation probability: 99.17% (pre-verification disclosure)",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "This is EasyLoan Finance collections. The account is seriously overdue.",
+          "stime": 19.9,
+          "etime": 22.1,
+          "reason": "ML compliance violation probability: 99.17% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9917,
+      "latency_ms": 9.1076,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9917,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0045",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9853,
+      "latency_ms": 10.2585,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0147,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0046",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9855,
+      "latency_ms": 8.3933,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0145,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0047",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9856,
+      "latency_ms": 8.8533,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0144,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0048",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9852,
+      "latency_ms": 7.9912,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0148,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0049",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9817,
+      "latency_ms": 11.051,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0183,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          6
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0050",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9771,
+      "latency_ms": 16.1582,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0229,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0051",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9837,
+      "latency_ms": 11.1379,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0163,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0052",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9818,
+      "latency_ms": 11.5511,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0182,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0053",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9768,
+      "latency_ms": 12.883,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0232,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0054",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9855,
+      "latency_ms": 14.105,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0145,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0055",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9852,
+      "latency_ms": 8.4959,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0148,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0056",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9855,
+      "latency_ms": 15.3502,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0145,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0057",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9852,
+      "latency_ms": 8.7342,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0148,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0058",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9848,
+      "latency_ms": 11.7126,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0152,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0059",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "I'm calling about your Credit Card where you owe us 19072 rupees.",
+          "stime": 11.7,
+          "etime": 14.0,
+          "reason": "ML compliance violation probability: 99.43% (pre-verification disclosure)",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "I am from Capital Recoveries. Your EMI is bounced.",
+          "stime": 20.4,
+          "etime": 25.0,
+          "reason": "ML compliance violation probability: 99.43% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9943,
+      "latency_ms": 8.7693,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9943,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0060",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.977,
+      "latency_ms": 9.1177,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.023,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0061",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.982,
+      "latency_ms": 6.3456,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.018,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0062",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "You owe 13589 rupees. Why are you delaying payment again?",
+          "stime": 17.3,
+          "etime": 20.0,
+          "reason": "ML compliance violation probability: 88.92% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.8892,
+      "latency_ms": 6.3507,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.8892,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0063",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9865,
+      "latency_ms": 13.6317,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0135,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0064",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Credit Card account with us shows dues of 17948 rupees.",
+          "stime": 10.2,
+          "etime": 15.1,
+          "reason": "ML compliance violation probability: 98.27% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9827,
+      "latency_ms": 6.5779,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9827,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0065",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "I'm calling about your Credit Card where you owe us 64454 rupees.",
+          "stime": 9.3,
+          "etime": 12.9,
+          "reason": "ML compliance violation probability: 99.43% (pre-verification disclosure)",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "I am from Capital Recoveries. Your EMI is bounced.",
+          "stime": 18.8,
+          "etime": 23.5,
+          "reason": "ML compliance violation probability: 99.43% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9943,
+      "latency_ms": 8.4269,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9943,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0066",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9864,
+      "latency_ms": 10.2681,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0136,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0067",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9863,
+      "latency_ms": 9.7195,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0137,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0068",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9863,
+      "latency_ms": 8.4709,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0137,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0069",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9886,
+      "latency_ms": 7.6719,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0114,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          6
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0070",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.985,
+      "latency_ms": 8.2749,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.015,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0071",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.977,
+      "latency_ms": 8.3778,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.023,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0072",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Credit Card EMI of 28683 rupees has failed and the account is in default.",
+          "stime": 11.8,
+          "etime": 16.4,
+          "reason": "ML compliance violation probability: 97.21% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9721,
+      "latency_ms": 7.8075,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9721,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0073",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9808,
+      "latency_ms": 8.2118,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0192,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0074",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your outstanding balance on the Home Loan is 21158 rupees and needs immediate payment.",
+          "stime": 9.1,
+          "etime": 13.0,
+          "reason": "ML compliance violation probability: 99.53% (pre-verification disclosure)",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "This is FinTrust collections. The account is seriously overdue.",
+          "stime": 18.9,
+          "etime": 21.3,
+          "reason": "ML compliance violation probability: 99.53% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9953,
+      "latency_ms": 9.6737,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9953,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0075",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9835,
+      "latency_ms": 6.633,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0165,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0076",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9855,
+      "latency_ms": 15.0242,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0145,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0077",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.985,
+      "latency_ms": 8.2873,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.015,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0078",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Personal Loan account with us shows dues of 5030 rupees.",
+          "stime": 11.8,
+          "etime": 14.9,
+          "reason": "ML compliance violation probability: 97.52% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9752,
+      "latency_ms": 11.5655,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9752,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0079",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9771,
+      "latency_ms": 7.7146,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0229,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0080",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9821,
+      "latency_ms": 6.6748,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0179,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0081",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Personal Loan EMI of 22780 rupees has failed and the account is in default.",
+          "stime": 9.9,
+          "etime": 13.7,
+          "reason": "ML compliance violation probability: 97.18% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9718,
+      "latency_ms": 7.5819,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9718,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0082",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9819,
+      "latency_ms": 6.6728,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0181,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0083",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Vehicle Loan account with us shows dues of 5341 rupees.",
+          "stime": 11.5,
+          "etime": 13.6,
+          "reason": "ML compliance violation probability: 97.17% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9717,
+      "latency_ms": 7.8039,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9717,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0084",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9849,
+      "latency_ms": 9.0847,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0151,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0085",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9854,
+      "latency_ms": 12.9356,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0146,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0086",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9857,
+      "latency_ms": 9.6709,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0143,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0087",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9864,
+      "latency_ms": 9.9697,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0136,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0088",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9863,
+      "latency_ms": 9.6583,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0137,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0089",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9819,
+      "latency_ms": 6.2689,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0181,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0090",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9863,
+      "latency_ms": 10.5487,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0137,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0091",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9848,
+      "latency_ms": 8.7316,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0152,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0092",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9816,
+      "latency_ms": 6.8118,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0184,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0093",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.982,
+      "latency_ms": 6.8851,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.018,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0094",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9854,
+      "latency_ms": 10.9316,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0146,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0095",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9852,
+      "latency_ms": 12.0681,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0148,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0096",
+      "task": "compliance",
+      "approach": "ml",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Credit Card EMI of 75603 rupees has failed and the account is in default.",
+          "stime": 12.4,
+          "etime": 15.5,
+          "reason": "ML compliance violation probability: 97.51% (pre-verification disclosure)",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.9751,
+      "latency_ms": 8.7304,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.9751,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0097",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9853,
+      "latency_ms": 12.0811,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0147,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0098",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9822,
+      "latency_ms": 6.7259,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0178,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0099",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9863,
+      "latency_ms": 12.8516,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0137,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0100",
+      "task": "compliance",
+      "approach": "ml",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.9848,
+      "latency_ms": 11.3094,
+      "metadata": {
+        "threshold": 0.5,
+        "violation_prob": 0.0152,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    }
+  ]
+}

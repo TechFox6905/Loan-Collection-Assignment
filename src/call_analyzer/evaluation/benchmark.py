@@ -13,6 +13,7 @@ from call_analyzer.evaluation.metrics import (
     evaluate_compliance_results,
     evaluate_profanity_results,
 )
+from call_analyzer.ml import MLComplianceDetector, MLProfanityDetector
 from call_analyzer.rule_based import detect_compliance_violation, detect_profanity
 from call_analyzer.schemas import (
     Conversation,
@@ -22,6 +23,7 @@ from call_analyzer.schemas import (
 )
 
 DetectorFn = Callable[[Conversation], DetectionResult]
+DEFAULT_MODELS_DIR = Path(__file__).resolve().parents[3] / "models"
 
 
 def load_ground_truth(labels_path: str | Path) -> list[dict[str, Any]]:
@@ -35,9 +37,29 @@ def get_detector(approach: DetectionApproach, task: DetectionTask) -> DetectorFn
     """Resolve a callable detector for a given (approach, task) pair."""
     if approach == "rule_based":
         return detect_profanity if task == "profanity" else detect_compliance_violation
+    if approach == "ml":
+        detector = MLProfanityDetector() if task == "profanity" else MLComplianceDetector()
+        return detector.detect
     raise NotImplementedError(
         f"Detector for approach='{approach}', task='{task}' is not implemented yet."
     )
+
+
+def _load_oof_ml_detector(
+    conversations: list[Conversation],
+    task: DetectionTask,
+    models_dir: Path = DEFAULT_MODELS_DIR,
+) -> DetectorFn | None:
+    """Return an OOF lookup detector if saved OOF predictions cover all evaluated calls."""
+    oof_path = models_dir / f"oof_{task}.json"
+    if not oof_path.is_file():
+        return None
+    raw_preds = json.loads(oof_path.read_text(encoding="utf-8"))
+    oof_map = {item["call_id"]: DetectionResult(**item) for item in raw_preds}
+    conv_ids = {c.call_id for c in conversations}
+    if not conv_ids.issubset(oof_map.keys()):
+        return None
+    return lambda conv: oof_map[conv.call_id]
 
 
 def _extract_error_cases(
@@ -92,9 +114,19 @@ def run_task_benchmark(
     task: DetectionTask,
     approach: DetectionApproach,
     detector: DetectorFn | None = None,
+    use_oof_for_ml: bool = True,
 ) -> dict[str, Any]:
     """Run one detector across all conversations and evaluate against ground truth."""
-    fn = detector or get_detector(approach, task)
+    evaluation_mode = "live_inference"
+    fn = detector
+    if fn is None and approach == "ml" and use_oof_for_ml:
+        oof_fn = _load_oof_ml_detector(conversations, task)
+        if oof_fn is not None:
+            fn = oof_fn
+            evaluation_mode = "5fold_oof_cv"
+    if fn is None:
+        fn = get_detector(approach, task)
+
     results = [fn(conv) for conv in conversations]
     results_by_id = {r.call_id: r for r in results}
 
@@ -108,6 +140,7 @@ def run_task_benchmark(
     return {
         "task": task,
         "approach": approach,
+        "evaluation_mode": evaluation_mode,
         "total_calls": len(results),
         "metrics": metrics,
         "error_cases": error_cases,

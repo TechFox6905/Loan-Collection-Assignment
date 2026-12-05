@@ -63,7 +63,7 @@ def main() -> int:
             overall = report["metrics"]["overall"]
             op = report["metrics"]["operational"]
             print(
-                f"[{task:10s} | {approach:10s}] "
+                f"[{task:10s} | {approach:10s} | {report['evaluation_mode']}] "
                 f"Acc={overall['accuracy']:.4f} P={overall['precision']:.4f} "
                 f"R={overall['recall']:.4f} F1={overall['f1']:.4f} "
                 f"(TP={overall['tp']}, FP={overall['fp']}, FN={overall['fn']}, TN={overall['tn']}) "
