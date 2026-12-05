@@ -1,0 +1,2293 @@
+{
+  "task": "compliance",
+  "approach": "rule_based",
+  "evaluation_mode": "live_inference",
+  "total_calls": 100,
+  "metrics": {
+    "overall": {
+      "total": 100,
+      "tp": 7,
+      "fp": 5,
+      "tn": 75,
+      "fn": 13,
+      "accuracy": 0.82,
+      "precision": 0.5833,
+      "recall": 0.35,
+      "f1": 0.4375,
+      "fp_call_ids": [
+        "CALL_0034",
+        "CALL_0039",
+        "CALL_0075",
+        "CALL_0087",
+        "CALL_0099"
+      ],
+      "fn_call_ids": [
+        "CALL_0004",
+        "CALL_0005",
+        "CALL_0007",
+        "CALL_0013",
+        "CALL_0019",
+        "CALL_0023",
+        "CALL_0036",
+        "CALL_0038",
+        "CALL_0059",
+        "CALL_0064",
+        "CALL_0065",
+        "CALL_0078",
+        "CALL_0083"
+      ]
+    },
+    "operational": {
+      "avg_latency_ms": 0.0236,
+      "p95_latency_ms": 0.029,
+      "total_cost_usd": 0.0,
+      "cost_per_1k_calls_usd": 0.0,
+      "total_input_tokens": 0.0,
+      "total_output_tokens": 0.0
+    }
+  },
+  "error_cases": [
+    {
+      "call_id": "CALL_0004",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0005",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0007",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0013",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0019",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0023",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0034",
+      "error_type": "FP",
+      "truth_present": false,
+      "pred_present": true,
+      "truth_speakers": [],
+      "pred_speakers": [
+        "Agent"
+      ],
+      "confidence": 0.95,
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 28121 rupees.",
+          "stime": 18.1,
+          "etime": 20.2,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ]
+    },
+    {
+      "call_id": "CALL_0036",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0038",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0039",
+      "error_type": "FP",
+      "truth_present": false,
+      "pred_present": true,
+      "truth_speakers": [],
+      "pred_speakers": [
+        "Agent"
+      ],
+      "confidence": 0.95,
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 13966 rupees.",
+          "stime": 22.1,
+          "etime": 25.0,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ]
+    },
+    {
+      "call_id": "CALL_0059",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0064",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0065",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0075",
+      "error_type": "FP",
+      "truth_present": false,
+      "pred_present": true,
+      "truth_speakers": [],
+      "pred_speakers": [
+        "Agent"
+      ],
+      "confidence": 0.95,
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 60872 rupees.",
+          "stime": 17.4,
+          "etime": 22.1,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ]
+    },
+    {
+      "call_id": "CALL_0078",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0083",
+      "error_type": "FN",
+      "truth_present": true,
+      "pred_present": false,
+      "truth_speakers": [
+        "Agent"
+      ],
+      "pred_speakers": [],
+      "confidence": 0.92,
+      "snippets": []
+    },
+    {
+      "call_id": "CALL_0087",
+      "error_type": "FP",
+      "truth_present": false,
+      "pred_present": true,
+      "truth_speakers": [],
+      "pred_speakers": [
+        "Agent"
+      ],
+      "confidence": 0.95,
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 70884 rupees.",
+          "stime": 19.6,
+          "etime": 24.0,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ]
+    },
+    {
+      "call_id": "CALL_0099",
+      "error_type": "FP",
+      "truth_present": false,
+      "pred_present": true,
+      "truth_speakers": [],
+      "pred_speakers": [
+        "Agent"
+      ],
+      "confidence": 0.95,
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 29009 rupees.",
+          "stime": 17.2,
+          "etime": 21.8,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "call_id": "CALL_0001",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0726,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0002",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0338,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0003",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.044,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0004",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0138,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0005",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0173,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0006",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.029,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0007",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0203,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0008",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Personal Loan EMI of 84230 rupees has failed and the account is in default.",
+          "stime": 9.4,
+          "etime": 11.8,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "in default"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0255,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0009",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Home Loan EMI of 60458 rupees has failed and the account is in default.",
+          "stime": 10.8,
+          "etime": 15.7,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "in default"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0193,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0010",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0267,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0011",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0255,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0012",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.026,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0013",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.014,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0014",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0267,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0015",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0261,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0016",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0209,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0017",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0259,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0018",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0248,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0019",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0137,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0020",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0295,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0021",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0276,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0022",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0272,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0023",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0139,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0024",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0252,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0025",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0251,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0026",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0248,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0027",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0259,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0028",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0265,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0029",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0195,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0030",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0193,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0031",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0232,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0032",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0249,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0033",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0246,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0034",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 28121 rupees.",
+          "stime": 18.1,
+          "etime": 20.2,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0219,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0035",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0199,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0036",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.012,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0037",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0252,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0038",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0134,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0039",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 13966 rupees.",
+          "stime": 22.1,
+          "etime": 25.0,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0208,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0040",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0196,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0041",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.023,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0042",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0264,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0043",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0248,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0044",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your outstanding balance on the Business Loan is 40510 rupees and needs immediate payment.",
+          "stime": 8.8,
+          "etime": 13.5,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0153,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0045",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.025,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0046",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0293,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0047",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0243,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0048",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0239,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0049",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0226,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0050",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0244,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0051",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0242,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0052",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0247,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0053",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0245,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0054",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0267,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0055",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0247,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0056",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0239,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0057",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0257,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0058",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0244,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0059",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0158,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0060",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0248,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0061",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0259,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0062",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0254,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0063",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0249,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0064",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0118,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0065",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0161,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0066",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0239,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0067",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0247,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0068",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0198,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0069",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0228,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0070",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0246,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0071",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0241,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0072",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Credit Card EMI of 28683 rupees has failed and the account is in default.",
+          "stime": 11.8,
+          "etime": 16.4,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "in default"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0188,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0073",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0251,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0074",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your outstanding balance on the Home Loan is 21158 rupees and needs immediate payment.",
+          "stime": 9.1,
+          "etime": 13.0,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0148,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0075",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 60872 rupees.",
+          "stime": 17.4,
+          "etime": 22.1,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.021,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0076",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0263,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0077",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0264,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0078",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.012,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0079",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0265,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0080",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0248,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0081",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Personal Loan EMI of 22780 rupees has failed and the account is in default.",
+          "stime": 9.9,
+          "etime": 13.7,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "in default"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0183,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0082",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0258,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0083",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0118,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0084",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0245,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0085",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0243,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0086",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.029,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0087",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 70884 rupees.",
+          "stime": 19.6,
+          "etime": 24.0,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0207,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0088",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0197,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0089",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0264,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0090",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0251,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          2
+        ],
+        "verification_response_indices": [
+          3
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0091",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0262,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0092",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0222,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0093",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0245,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0094",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0254,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0095",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0254,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0096",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Credit Card EMI of 75603 rupees has failed and the account is in default.",
+          "stime": 12.4,
+          "etime": 15.5,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "in default"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0173,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          2
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0097",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0287,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": [
+          5
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0098",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0254,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": []
+      }
+    },
+    {
+      "call_id": "CALL_0099",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "Your outstanding balance is 29009 rupees.",
+          "stime": 17.2,
+          "etime": 21.8,
+          "reason": "Agent disclosed sensitive financial information without requesting identity verification.",
+          "matched_text": "outstanding balance"
+        }
+      ],
+      "confidence": 0.95,
+      "latency_ms": 0.0213,
+      "metadata": {
+        "verification_completed": false,
+        "verification_request_indices": [],
+        "verification_response_indices": [],
+        "disclosure_indices": [
+          4
+        ]
+      }
+    },
+    {
+      "call_id": "CALL_0100",
+      "task": "compliance",
+      "approach": "rule_based",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.92,
+      "latency_ms": 0.0276,
+      "metadata": {
+        "verification_completed": true,
+        "verification_request_indices": [
+          3
+        ],
+        "verification_response_indices": [
+          4
+        ],
+        "disclosure_indices": []
+      }
+    }
+  ]
+}
