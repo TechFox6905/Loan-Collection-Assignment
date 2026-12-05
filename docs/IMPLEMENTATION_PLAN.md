@@ -43,7 +43,9 @@ Loan-Collection-Assignment/
 ├── scripts/
 │   ├── eda_and_annotate.py         # Dataset inspection & annotation validation helper
 │   ├── train_ml.py                 # Train & serialize ML models with CV evaluation
-│   └── run_benchmark.py            # Run all 6 pipelines & export comparative metrics
+│   ├── run_benchmark.py            # Run all 6 pipelines & export comparative metrics
+│   ├── generate_report_assets.py   # Export comparative tables & figures
+│   └── build_report_pdf.py         # Render technical_report.pdf
 ├── src/
 │   └── call_analyzer/
 │       ├── __init__.py
@@ -66,11 +68,12 @@ Loan-Collection-Assignment/
 ├── app/
 │   └── streamlit_app.py            # Interactive Streamlit UI for Task 1 & Task 2 across all 3 approaches
 └── tests/
-    ├── test_loader_and_schemas.py
-    ├── test_rule_based.py
-    ├── test_ml.py
+    ├── test_app_smoke.py
+    ├── test_evaluation.py
     ├── test_llm.py
-    └── test_evaluation.py
+    ├── test_loader_and_schemas.py
+    ├── test_ml.py
+    └── test_rule_based.py
 ```
 
 ### Unified Output Contract
@@ -104,15 +107,13 @@ Because the dataset contains **100 unlabeled call transcripts**, rigorous evalua
 
 ## 4. Technical Design of the Three Approaches
 
-### Approach 1: Rule-Based (Regex & Pattern State Machine)
+### Approach 1: Rule-Based (Generic First-Pass Regex & Pattern State Machine)
 - **Task 1 (Profanity):**
-  - Multi-tier regex lexicon (strong profanity, mild profanity/expletives, abusive insults/harassment) with word boundaries (`\b`), morphological variants, and obfuscation handling.
-  - Evaluated **per utterance** so `Agent` vs. `Customer` attribution and snippet extraction are exact and deterministic.
-  - Confidence heuristic derived from match severity/count (or `1.0` for strong explicit match, lower for mild/borderline terms).
+  - Generic explicit-profanity regex tiers (`explicit_profanity`, `general_vulgarity`) with strict word boundaries (`\b`) to avoid false positives, evaluated **per utterance** for deterministic `Agent` vs. `Customer` attribution without dataset-overfit mild slang rules.
 - **Task 2 (Compliance Violation):**
   - Sequential state machine iterating through utterances in chronological order (`stime` / list index):
-    - Track state: `verification_requested` $\rightarrow$ `verification_completed` (Customer responds with verification info).
-    - Check each `Agent` utterance for sensitive financial disclosure patterns (rupee/currency amounts, EMI, overdue/pending/unpaid/bounced status, balance, dues).
+    - Track state: `verification_requested` $\rightarrow$ `verification_completed` (Customer responds without explicit refusal).
+    - Check each `Agent` utterance against generic sensitive financial disclosure patterns (`rs./$/usd`, `outstanding balance`, `is overdue`, `in default`).
     - Trigger violation if sensitive financial info is disclosed while `verification_completed` is `False` (handling both *never verified* and *disclosed before verification*).
 
 ### Approach 2: Machine Learning
@@ -205,7 +206,11 @@ All 6 pipelines (2 tasks × 3 approaches) will be evaluated on the exact same 10
 - **Ambiguity in Task 2 edge cases:** Mitigated by inspecting all 100 calls upfront and codifying clear, defensible rules in `ANNOTATION_GUIDELINES.md`.
 - **LLM API availability in deployed Streamlit UI:** Mitigated by supporting Streamlit Secrets, environment variables, and an optional UI sidebar API key input.
 
-### Decisions Needed Before Drafting Subtasks
-1. **LLM Provider:** Which provider/model do you want to use for Approach 3 (e.g., **Google Gemini**, **OpenAI**, **Anthropic**, or **local Ollama/Groq**)?
-2. **ML Scope:** Are you comfortable with **utterance-level TF-IDF + calibrated linear models** (with an optional comparison against **pretrained transformer embeddings**, e.g., `sentence-transformers` or HuggingFace zero-shot/fine-tuned baseline if needed)?
-3. **Deployment Target:** Will you deploy the Streamlit app on **Streamlit Community Cloud**?
+### Evaluation Rigor on Template-Structured Data
+- Keep `data/raw/` (`100` calls) completely unmodified as the official source-of-truth benchmark.
+- Because the `100` calls come from `16` normalized templates, evaluating Approach 1 with generic untuned rules exposes regex brittleness on unenumerated domain phrasing, while evaluating Approach 2 under both `splits.json` (stratified 5-fold OOF CV) and **Template-Grouped 5-Fold CV** (`StratifiedGroupKFold` grouped by normalized conversation template) measures ML generalization to unseen phrasing templates without altering `data/raw/`.
+
+### Confirmed Technical Decisions
+1. **LLM Provider:** **Google Gemini** (`google-genai`).
+2. **ML Scope:** **Utterance-level TF-IDF + calibrated linear models** (with an order-aware two-stage pipeline for Task 2).
+3. **Deployment Target:** **Streamlit Community Cloud**.
