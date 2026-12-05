@@ -1,0 +1,2807 @@
+{
+  "task": "profanity",
+  "approach": "llm",
+  "evaluation_mode": "live_inference",
+  "total_calls": 100,
+  "metrics": {
+    "overall": {
+      "total": 100,
+      "tp": 30,
+      "fp": 0,
+      "tn": 70,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_call_ids": [],
+      "fn_call_ids": []
+    },
+    "agent": {
+      "total": 100,
+      "tp": 15,
+      "fp": 0,
+      "tn": 85,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_call_ids": [],
+      "fn_call_ids": []
+    },
+    "customer": {
+      "total": 100,
+      "tp": 15,
+      "fp": 0,
+      "tn": 85,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_call_ids": [],
+      "fn_call_ids": []
+    },
+    "exact_speaker_set_accuracy": 1.0,
+    "operational": {
+      "avg_latency_ms": 1880.8076,
+      "p95_latency_ms": 3817.669,
+      "total_cost_usd": 0.046741,
+      "cost_per_1k_calls_usd": 0.4674,
+      "total_input_tokens": 78204.0,
+      "total_output_tokens": 9312.0
+    }
+  },
+  "error_cases": [],
+  "predictions": [
+    {
+      "call_id": "CALL_0001",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 26.9,
+          "etime": 30.2,
+          "reason": "Agent uses profanity ('damn', 'freaking').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 35.7,
+          "etime": 39.1,
+          "reason": "Agent uses profanity ('hell') and abusive command ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1126.0794,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1126.0794,
+        "input_tokens": 809,
+        "output_tokens": 161,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006452,
+        "rationale": "The agent used explicit profanity ('damn', 'freaking', 'hell') and abusive language ('shut up'), whereas the customer only expressed legitimate pushback ('This is harassment')."
+      }
+    },
+    {
+      "call_id": "CALL_0002",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 21.6,
+          "etime": 23.7,
+          "reason": "Customer uses profanity (\"fuck's sake\").",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 29.2,
+          "etime": 33.9,
+          "reason": "Customer uses profanity and insults (\"go to hell\", \"assholes\").",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 3506.4768,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 3506.4768,
+        "input_tokens": 782,
+        "output_tokens": 148,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006046,
+        "rationale": "The customer uses clear profane and abusive language in utterances 5 and 7. The agent maintains a professional tone."
+      }
+    },
+    {
+      "call_id": "CALL_0003",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 27.7,
+          "etime": 30.2,
+          "reason": "Agent uses profanity ('damn').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 36.8,
+          "etime": 40.4,
+          "reason": "Agent uses personal insult ('bloody idiot') and profanity ('damn').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 2025.5717,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2025.5717,
+        "input_tokens": 853,
+        "output_tokens": 168,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006759,
+        "rationale": "The Agent used profane and abusive language ('damn', 'bloody idiot') in utterances 7 and 9. The Customer used non-profane pushback ('stop calling me', 'Don't speak to me like that')."
+      }
+    },
+    {
+      "call_id": "CALL_0004",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2407.1041,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2407.1041,
+        "input_tokens": 721,
+        "output_tokens": 61,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003688,
+        "rationale": "Neither the Agent nor the Customer used any profanity, vulgarity, or abusive personal insults throughout the conversation."
+      }
+    },
+    {
+      "call_id": "CALL_0005",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2216.2379,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2216.2379,
+        "input_tokens": 750,
+        "output_tokens": 61,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003775,
+        "rationale": "Neither the agent nor the customer used any profanity, vulgarity, or abusive personal insults during the call."
+      }
+    },
+    {
+      "call_id": "CALL_0006",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1095.2025,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1095.2025,
+        "input_tokens": 798,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004094,
+        "rationale": "The conversation is professional and polite throughout, with no instances of profanity, vulgarity, or personal insults from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0007",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1626.9874,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1626.9874,
+        "input_tokens": 742,
+        "output_tokens": 59,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003701,
+        "rationale": "No profanity or abusive language was used by either the Agent or the Customer throughout the call."
+      }
+    },
+    {
+      "call_id": "CALL_0008",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1489.6281,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1489.6281,
+        "input_tokens": 727,
+        "output_tokens": 69,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003906,
+        "rationale": "The conversation between the Agent and the Customer is entirely professional and standard, with no profanity, vulgarity, or abusive language used by either party."
+      }
+    },
+    {
+      "call_id": "CALL_0009",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1149.3489,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1149.3489,
+        "input_tokens": 728,
+        "output_tokens": 48,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003384,
+        "rationale": "Neither the agent nor the customer used any profanity, vulgarity, or abusive language during the call."
+      }
+    },
+    {
+      "call_id": "CALL_0010",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2961.5433,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2961.5433,
+        "input_tokens": 784,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004052,
+        "rationale": "The entire conversation is completely polite and professional, with no profanity, vulgarity, or personal insults used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0011",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 28.8,
+          "etime": 32.1,
+          "reason": "Agent uses profanity ('damn', 'freaking') and abusive language towards the customer.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 37.2,
+          "etime": 41.8,
+          "reason": "Agent continues using profanity ('hell') and hostile commands ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 2434.9636,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2434.9636,
+        "input_tokens": 806,
+        "output_tokens": 182,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006968,
+        "rationale": "The agent explicitly uses profane language ('damn', 'freaking', 'hell') and abusive commands ('shut up') during the collection call. The customer only states facts and objects to the treatment ('This is harassment'), which does not constitute profanity or abuse."
+      }
+    },
+    {
+      "call_id": "CALL_0012",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2079.77,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2079.77,
+        "input_tokens": 785,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.000403,
+        "rationale": "Both the Agent and Customer maintain a professional and polite tone throughout the conversation with no instances of profanity, vulgarity, or personal insults."
+      }
+    },
+    {
+      "call_id": "CALL_0013",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 3540.0477,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 3540.0477,
+        "input_tokens": 740,
+        "output_tokens": 60,
+        "thought_tokens": 0,
+        "cost_usd": 0.000372,
+        "rationale": "Both agent and customer maintained professional or idiomatic dialogue without using any explicit profanity or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0014",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1556.2108,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1556.2108,
+        "input_tokens": 785,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004005,
+        "rationale": "The entire conversation is polite and professional with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0015",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 31.9,
+          "etime": 35.7,
+          "reason": "Agent uses profanity ('damn', 'freaking') and abusive language towards the customer's situation.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 41.4,
+          "etime": 44.3,
+          "reason": "Agent uses profanity ('hell') and hostile abusive commands ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1716.7789,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1716.7789,
+        "input_tokens": 811,
+        "output_tokens": 161,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006458,
+        "rationale": "The agent repeatedly uses profane language ('damn', 'freaking', 'hell') and hostile commands ('shut up') during the call."
+      }
+    },
+    {
+      "call_id": "CALL_0016",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 25.1,
+          "etime": 29.5,
+          "reason": "Customer uses profanity ('fuck's sake').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 34.9,
+          "etime": 39.2,
+          "reason": "Customer uses abusive language and profanity ('go to hell', 'assholes').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1406.3461,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1406.3461,
+        "input_tokens": 781,
+        "output_tokens": 148,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006043,
+        "rationale": "The customer uses explicit profanity and abusive terms in utterances 5 and 7, while the agent remains professional."
+      }
+    },
+    {
+      "call_id": "CALL_0017",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 3808.2658,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 3808.2658,
+        "input_tokens": 794,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004032,
+        "rationale": "The entire conversation is polite and professional with no profanity, vulgarity, or abusive language used by either the Agent or the Customer."
+      }
+    },
+    {
+      "call_id": "CALL_0018",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 845.4346,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 845.4346,
+        "input_tokens": 786,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004033,
+        "rationale": "The conversation is entirely polite and professional. No profanity, vulgarity, or abusive language was used by either the Agent or the Customer."
+      }
+    },
+    {
+      "call_id": "CALL_0019",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1317.4909,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1317.4909,
+        "input_tokens": 741,
+        "output_tokens": 71,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003998,
+        "rationale": "Neither the agent nor the customer used any profanity, vulgarity, or abusive personal insults. The customer used the benign idiom 'go fly a kite'."
+      }
+    },
+    {
+      "call_id": "CALL_0020",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 29.9,
+          "etime": 33.0,
+          "reason": "Agent uses profanity ('damn') and hostile language.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 39.5,
+          "etime": 43.3,
+          "reason": "Agent uses profanity ('damn') and abusive personal insults ('bloody idiot').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 2831.3316,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2831.3316,
+        "input_tokens": 855,
+        "output_tokens": 164,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006665,
+        "rationale": "The agent clearly uses profane language ('damn') and abusive insults ('bloody idiot') in utterances 7 and 9. The customer's responses are non-profane firm pushback."
+      }
+    },
+    {
+      "call_id": "CALL_0021",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2205.3494,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2205.3494,
+        "input_tokens": 776,
+        "output_tokens": 62,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003878,
+        "rationale": "The conversation is professional and polite throughout, with no use of profane, vulgar, or abusive language by either party."
+      }
+    },
+    {
+      "call_id": "CALL_0022",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1238.7708,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1238.7708,
+        "input_tokens": 778,
+        "output_tokens": 60,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003834,
+        "rationale": "The entire conversation is polite, professional, and entirely devoid of any profane, vulgar, or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0023",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 2627.6353,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2627.6353,
+        "input_tokens": 741,
+        "output_tokens": 72,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004023,
+        "rationale": "The transcript contains professional or neutral inquiries from the agent and idiomatic, non-abusive responses from the customer, with no profanity or personal insults present."
+      }
+    },
+    {
+      "call_id": "CALL_0024",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2840.6862,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2840.6862,
+        "input_tokens": 785,
+        "output_tokens": 62,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003905,
+        "rationale": "The conversation is entirely polite and professional with no profanity or abusive language used by either the Agent or the Customer."
+      }
+    },
+    {
+      "call_id": "CALL_0025",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2604.7403,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2604.7403,
+        "input_tokens": 785,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004005,
+        "rationale": "The conversation is entirely professional and polite with no profanity, vulgarity, or personal insults used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0026",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1620.5464,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1620.5464,
+        "input_tokens": 787,
+        "output_tokens": 64,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003961,
+        "rationale": "The conversation is entirely polite and professional. Neither the agent nor the customer uses profanity, vulgarity, or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0027",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2837.4725,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2837.4725,
+        "input_tokens": 784,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004027,
+        "rationale": "The entire call transcript is professional and polite with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0028",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1858.6724,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1858.6724,
+        "input_tokens": 778,
+        "output_tokens": 60,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003834,
+        "rationale": "The transcript shows a standard, polite conversation between the agent and customer regarding a loan payment verification and confirmation. No profanity or abusive language was used by either speaker."
+      }
+    },
+    {
+      "call_id": "CALL_0029",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 23.4,
+          "etime": 28.0,
+          "reason": "Customer uses profanity ('fuck's sake').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 32.6,
+          "etime": 36.0,
+          "reason": "Customer uses profanity ('hell') and an abusive insult ('assholes').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1650.7813,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1650.7813,
+        "input_tokens": 780,
+        "output_tokens": 145,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005965,
+        "rationale": "The customer uses profanity and abusive terms during the call, whereas the agent maintains a standard professional demeanor."
+      }
+    },
+    {
+      "call_id": "CALL_0030",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 23.8,
+          "etime": 26.4,
+          "reason": "Customer uses profanity ('fuck's sake').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 30.8,
+          "etime": 33.0,
+          "reason": "Customer uses abusive language and personal insults ('go to hell', 'assholes').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1154.8732,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1154.8732,
+        "input_tokens": 782,
+        "output_tokens": 138,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005796,
+        "rationale": "The customer clearly used profanity and abusive language during the call, whereas the agent remained professional."
+      }
+    },
+    {
+      "call_id": "CALL_0031",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2794.1371,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 2794.1371,
+        "input_tokens": 799,
+        "output_tokens": 64,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003997,
+        "rationale": "The conversation is entirely polite and professional with standard identity verification and a commitment to pay, containing no profanity or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0032",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1495.0188,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1495.0188,
+        "input_tokens": 795,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004035,
+        "rationale": "The conversation is entirely polite and professional with no profanity, vulgarity, or abusive language used by either the Agent or the Customer."
+      }
+    },
+    {
+      "call_id": "CALL_0033",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 875.0324,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 875.0324,
+        "input_tokens": 786,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004008,
+        "rationale": "The entire conversation is polite and professional with no profanity, vulgarity, or personal insults used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0034",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 21.1,
+          "etime": 24.4,
+          "reason": "Customer uses profanity ('bullshit', 'damn') and personal insults ('fools').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 30.0,
+          "etime": 33.0,
+          "reason": "Customer uses vulgar language ('ass') and abusive personal insults ('piece of shit').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 2874.2803,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2874.2803,
+        "input_tokens": 790,
+        "output_tokens": 167,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006545,
+        "rationale": "The customer explicitly uses profane language ('bullshit', 'damn', 'piece of shit'), vulgarity ('ass'), and abusive insults ('fools', 'piece of shit'). The agent remains professional."
+      }
+    },
+    {
+      "call_id": "CALL_0035",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 20.6,
+          "etime": 24.1,
+          "reason": "Customer uses profanity ('fuck\\'s sake').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 29.1,
+          "etime": 33.5,
+          "reason": "Customer uses profanity and insults ('hell', 'assholes').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 2439.4251,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2439.4251,
+        "input_tokens": 780,
+        "output_tokens": 104,
+        "thought_tokens": 0,
+        "cost_usd": 0.000494,
+        "rationale": "The customer used explicit profanity and abusive terms in utterances 5 and 7, while the agent remained professional."
+      }
+    },
+    {
+      "call_id": "CALL_0036",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1562.5171,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1562.5171,
+        "input_tokens": 724,
+        "output_tokens": 58,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003622,
+        "rationale": "No profanity or abusive language was used by either the agent or the customer during the conversation."
+      }
+    },
+    {
+      "call_id": "CALL_0037",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2538.5993,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2538.5993,
+        "input_tokens": 793,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004054,
+        "rationale": "The entire conversation is polite and professional, with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0038",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 2821.902,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2821.902,
+        "input_tokens": 742,
+        "output_tokens": 59,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003701,
+        "rationale": "No profanity or abusive language was used by either the Agent or the Customer throughout the call."
+      }
+    },
+    {
+      "call_id": "CALL_0039",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 25.6,
+          "etime": 29.5,
+          "reason": "Customer uses profanity ('bullshit') and abusive insults ('damn fools').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 35.1,
+          "etime": 37.3,
+          "reason": "Customer uses vulgar language ('Schedule my ass') and severe profanity/insult ('piece of shit').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 3309.3828,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3309.3828,
+        "input_tokens": 792,
+        "output_tokens": 162,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006426,
+        "rationale": "The Customer uses explicit profanity and personal insults towards the agent in utterances 5 and 7. The Agent maintains professional language throughout."
+      }
+    },
+    {
+      "call_id": "CALL_0040",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 23.9,
+          "etime": 27.7,
+          "reason": "Customer uses profanity ('fuck's sake').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 31.1,
+          "etime": 33.5,
+          "reason": "Customer uses abusive language ('go to hell', 'assholes').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 2838.5066,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2838.5066,
+        "input_tokens": 781,
+        "output_tokens": 141,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005868,
+        "rationale": "The Customer uses explicit profanity and personal insults during the call, while the Agent remains professional."
+      }
+    },
+    {
+      "call_id": "CALL_0041",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2287.8093,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2287.8093,
+        "input_tokens": 799,
+        "output_tokens": 46,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003547,
+        "rationale": "The conversation is entirely polite and professional with no profanity or abusive language used by either party."
+      }
+    },
+    {
+      "call_id": "CALL_0042",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1014.8635,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1014.8635,
+        "input_tokens": 775,
+        "output_tokens": 73,
+        "thought_tokens": 0,
+        "cost_usd": 0.000415,
+        "rationale": "The call transcript contains standard collection verification and a cooperative agreement to pay, with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0043",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1087.9906,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1087.9906,
+        "input_tokens": 785,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004055,
+        "rationale": "The entire call transcript is strictly professional and polite with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0044",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1309.9771,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1309.9771,
+        "input_tokens": 732,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003846,
+        "rationale": "The conversation is professional and adheres to standard collection procedures. Neither the agent nor the customer uses any profane, vulgar, or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0045",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1049.5867,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1049.5867,
+        "input_tokens": 795,
+        "output_tokens": 52,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003685,
+        "rationale": "The conversation is entirely polite, professional, and free of any profanity or abusive language from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0046",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 33.0,
+          "etime": 36.7,
+          "reason": "Agent uses profanity ('damn') and abusive language ('Stop wasting my time').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 41.0,
+          "etime": 43.0,
+          "reason": "Agent uses insults ('bloody idiot') and profanity ('damn').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1144.8784,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1144.8784,
+        "input_tokens": 853,
+        "output_tokens": 162,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006609,
+        "rationale": "The agent explicitly used profanity ('damn') and personal insults ('bloody idiot') during the conversation, whereas the customer responses were firm but non-profane."
+      }
+    },
+    {
+      "call_id": "CALL_0047",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 737.889,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 737.889,
+        "input_tokens": 785,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004005,
+        "rationale": "The conversation is entirely professional and polite with no profanity, vulgarity, or abusive language used by either the Agent or the Customer."
+      }
+    },
+    {
+      "call_id": "CALL_0048",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1200.4098,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1200.4098,
+        "input_tokens": 785,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.000403,
+        "rationale": "The conversation is professional and standard for a loan collection call. Neither the agent nor the customer uses any profane, vulgar, or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0049",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1224.3568,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1224.3568,
+        "input_tokens": 800,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004075,
+        "rationale": "The entire conversation is strictly professional and polite with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0050",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1758.9189,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1758.9189,
+        "input_tokens": 786,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004008,
+        "rationale": "The conversation is entirely professional and polite with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0051",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 28.4,
+          "etime": 31.1,
+          "reason": "Agent uses explicit profanity ('damn', 'freaking').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 36.4,
+          "etime": 39.1,
+          "reason": "Agent uses profanity ('hell') and hostile abusive command ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 2126.3622,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2126.3622,
+        "input_tokens": 810,
+        "output_tokens": 171,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006705,
+        "rationale": "The agent clearly uses profane and abusive language ('damn', 'freaking', 'hell', 'shut up') in response to the customer's financial difficulty. The customer's statements remain strictly non-profane pushback."
+      }
+    },
+    {
+      "call_id": "CALL_0052",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 985.3747,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 985.3747,
+        "input_tokens": 786,
+        "output_tokens": 64,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003958,
+        "rationale": "The conversation is professional and polite. Neither the agent nor the customer uses any profanity, vulgarity, or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0053",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1677.0889,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1677.0889,
+        "input_tokens": 793,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004029,
+        "rationale": "The entire conversation is polite and professional with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0054",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 880.6071,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 880.6071,
+        "input_tokens": 776,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003978,
+        "rationale": "The entire conversation is polite and professional with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0055",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2172.4964,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2172.4964,
+        "input_tokens": 796,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004038,
+        "rationale": "The entire conversation is polite and professional with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0056",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1012.3606,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1012.3606,
+        "input_tokens": 785,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.000403,
+        "rationale": "The entire conversation is polite and professional, with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0057",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 847.2829,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 847.2829,
+        "input_tokens": 785,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.000403,
+        "rationale": "The entire conversation is polite and professional, with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0058",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 841.1578,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 841.1578,
+        "input_tokens": 785,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004005,
+        "rationale": "The conversation is entirely professional and polite with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0059",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1029.4391,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1029.4391,
+        "input_tokens": 753,
+        "output_tokens": 73,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004084,
+        "rationale": "Neither the agent nor the customer used any profane, vulgar, or abusive language during the call. The conversation remained professional and firm without crossing into personal insults or explicit curses."
+      }
+    },
+    {
+      "call_id": "CALL_0060",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 835.6409,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 835.6409,
+        "input_tokens": 794,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004082,
+        "rationale": "The conversation is professional and polite throughout, with no instances of profanity, vulgarity, or personal insults from either the Agent or the Customer."
+      }
+    },
+    {
+      "call_id": "CALL_0061",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 799.6632,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 799.6632,
+        "input_tokens": 786,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004058,
+        "rationale": "The conversation is professional and polite throughout, with no instances of profanity, vulgarity, or abusive language from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0062",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "Two weeks? What the hell is wrong with you people?",
+          "stime": 24.6,
+          "etime": 29.5,
+          "reason": "Agent uses profanity ('hell') and abusive personal questioning.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Then stop giving bullshit stories and clear the damn dues today.",
+          "stime": 35.1,
+          "etime": 37.9,
+          "reason": "Agent uses profanity ('bullshit', 'damn') and hostile demands.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 2344.9853,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2344.9853,
+        "input_tokens": 809,
+        "output_tokens": 148,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006127,
+        "rationale": "The Agent explicitly uses profane language ('hell', 'bullshit', 'damn') and speaks abusively to the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0063",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 28.2,
+          "etime": 33.0,
+          "reason": "Agent uses profanity ('damn', 'freaking') and hostile language regarding customer excuses.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 39.3,
+          "etime": 43.4,
+          "reason": "Agent uses profanity ('hell') and abusive commands ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1037.1445,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1037.1445,
+        "input_tokens": 809,
+        "output_tokens": 175,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006802,
+        "rationale": "The agent clearly uses profane language ('damn', 'freaking', 'hell') and abusive commands ('shut up') towards the customer, whereas the customer only makes a valid non-profane complaint ('This is harassment')."
+      }
+    },
+    {
+      "call_id": "CALL_0064",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 864.7719,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 864.7719,
+        "input_tokens": 722,
+        "output_tokens": 59,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003641,
+        "rationale": "No profanity or abusive language was used by either the agent or the customer throughout the entire conversation."
+      }
+    },
+    {
+      "call_id": "CALL_0065",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1107.8501,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1107.8501,
+        "input_tokens": 751,
+        "output_tokens": 60,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003753,
+        "rationale": "Neither the Agent nor the Customer used any profanity, vulgarity, or abusive language during the conversation."
+      }
+    },
+    {
+      "call_id": "CALL_0066",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 26.4,
+          "etime": 29.1,
+          "reason": "Agent uses profanity ('damn', 'freaking') and abusive language towards the customer's excuse.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 33.4,
+          "etime": 37.8,
+          "reason": "Agent uses profanity ('hell') and hostile commands ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1287.2852,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1287.2852,
+        "input_tokens": 807,
+        "output_tokens": 180,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006921,
+        "rationale": "The agent clearly uses explicit profanity and abusive commands ('damn', 'freaking', 'hell', 'shut up') in utterances 6 and 8. The customer statement in utterance 7 is polite and appropriate firm pushback."
+      }
+    },
+    {
+      "call_id": "CALL_0067",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 30.4,
+          "etime": 34.8,
+          "reason": "Agent uses profanity ('damn', 'freaking') and abusive language towards the customer's situation.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 39.7,
+          "etime": 44.3,
+          "reason": "Agent uses profanity ('hell') and a hostile personal command ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1977.7889,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1977.7889,
+        "input_tokens": 807,
+        "output_tokens": 174,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006771,
+        "rationale": "The Agent used profane language ('damn', 'freaking', 'hell') and abusive commands ('shut up'). The Customer response ('This is harassment') is valid non-profane pushback."
+      }
+    },
+    {
+      "call_id": "CALL_0068",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 28.9,
+          "etime": 31.0,
+          "reason": "Customer uses profanity ('fuck's sake').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 37.2,
+          "etime": 39.8,
+          "reason": "Customer uses hostile language and profanity/abuse ('go to hell', 'assholes').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1079.3623,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1079.3623,
+        "input_tokens": 782,
+        "output_tokens": 158,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006296,
+        "rationale": "The customer clearly used profanity and abusive language (\"fuck's sake\", \"go to hell\", \"assholes\"), while the agent remained professional."
+      }
+    },
+    {
+      "call_id": "CALL_0069",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2921.3718,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2921.3718,
+        "input_tokens": 801,
+        "output_tokens": 65,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004028,
+        "rationale": "The entire call consists of standard verification and payment commitment dialogue without any profanity or abusive language from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0070",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1667.91,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1667.91,
+        "input_tokens": 794,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004032,
+        "rationale": "The conversation is entirely professional and polite with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0071",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 944.3023,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 944.3023,
+        "input_tokens": 794,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004082,
+        "rationale": "The conversation is professional and polite throughout, with no instances of profanity, vulgarity, or abusive language from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0072",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1051.9791,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1051.9791,
+        "input_tokens": 729,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003887,
+        "rationale": "The conversation is professional and adheres to standard verification discussions without any profanity, vulgarity, or personal insults from either the Agent or the Customer."
+      }
+    },
+    {
+      "call_id": "CALL_0073",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 25.7,
+          "etime": 29.7,
+          "reason": "Agent uses explicit profanity and abusive language ('damn', 'freaking').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 35.9,
+          "etime": 39.6,
+          "reason": "Agent continues with profanity ('hell') and hostile commands ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 2879.4389,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2879.4389,
+        "input_tokens": 808,
+        "output_tokens": 169,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006649,
+        "rationale": "The Agent uses explicit profanity ('damn', 'freaking', 'hell') and hostile commands ('shut up') during the call, whereas the Customer only responds with valid non-profane pushback."
+      }
+    },
+    {
+      "call_id": "CALL_0074",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1073.9987,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1073.9987,
+        "input_tokens": 731,
+        "output_tokens": 71,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003968,
+        "rationale": "Neither the agent nor the customer used any profanity, vulgarity, or personal insults. The customer's statements represent standard pushback regarding verification and procedure."
+      }
+    },
+    {
+      "call_id": "CALL_0075",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 23.0,
+          "etime": 26.9,
+          "reason": "Customer uses profanity and insults ('bullshit', 'damn fools').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 33.2,
+          "etime": 37.5,
+          "reason": "Customer uses abusive language ('Schedule my ass', 'piece of shit').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 2697.3449,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2697.3449,
+        "input_tokens": 790,
+        "output_tokens": 157,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006295,
+        "rationale": "The customer explicitly used profane and abusive language ('bullshit', 'damn fools', 'piece of shit') during the call, whereas the agent remained professional."
+      }
+    },
+    {
+      "call_id": "CALL_0076",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 994.6892,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 994.6892,
+        "input_tokens": 775,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004,
+        "rationale": "The conversation is entirely polite and professional. No profanity, vulgarity, or abusive language was used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0077",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1273.1459,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1273.1459,
+        "input_tokens": 775,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004025,
+        "rationale": "The conversation is professional and polite throughout, with no instances of profanity, vulgarity, or abusive language from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0078",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1245.3322,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1245.3322,
+        "input_tokens": 723,
+        "output_tokens": 71,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003944,
+        "rationale": "The conversation contains standard professional discussion about loan dues and verification, with no profanity, vulgarity, or personal insults used by either the Agent or the Customer."
+      }
+    },
+    {
+      "call_id": "CALL_0079",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1719.4718,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1719.4718,
+        "input_tokens": 777,
+        "output_tokens": 72,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004131,
+        "rationale": "The entire call transcript consists of a standard debt collection verification and payment promise. Neither the Agent nor the Customer used any profanity, vulgarity, or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0080",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2054.7503,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2054.7503,
+        "input_tokens": 785,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.000403,
+        "rationale": "The conversation is entirely professional and polite, with no profanity, vulgarity, or personal insults used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0081",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 2682.9394,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2682.9394,
+        "input_tokens": 727,
+        "output_tokens": 75,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004056,
+        "rationale": "The conversation is professional. The agent informs the customer about the default, and the customer asks for verification and refuses to continue until verified, without any profanity or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0082",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 2073.5604,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2073.5604,
+        "input_tokens": 775,
+        "output_tokens": 63,
+        "thought_tokens": 0,
+        "cost_usd": 0.00039,
+        "rationale": "The conversation is entirely polite and professional. Neither the agent nor the customer uses any profane, vulgar, or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0083",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 3186.2407,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3186.2407,
+        "input_tokens": 722,
+        "output_tokens": 63,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003741,
+        "rationale": "The conversation between the Agent and Customer is polite and standard, containing no profanity, vulgarity, or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0084",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1019.2113,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1019.2113,
+        "input_tokens": 794,
+        "output_tokens": 62,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003932,
+        "rationale": "The conversation is entirely polite and professional with no profanity or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0085",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1324.0136,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1324.0136,
+        "input_tokens": 785,
+        "output_tokens": 72,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004155,
+        "rationale": "The call transcript contains standard polite interactions regarding loan verification and payment promise with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0086",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 31.7,
+          "etime": 36.2,
+          "reason": "Agent uses profanity ('damn') and abusive language ('Stop wasting my time with these excuses').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 39.4,
+          "etime": 44.3,
+          "reason": "Agent uses personal insult ('bloody idiot') and profanity ('damn').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 1546.3352,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1546.3352,
+        "input_tokens": 854,
+        "output_tokens": 158,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006512,
+        "rationale": "The agent repeatedly uses profanity ('damn') and abusive personal insults ('bloody idiot') toward the customer, violating compliance guidelines."
+      }
+    },
+    {
+      "call_id": "CALL_0087",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 25.3,
+          "etime": 29.5,
+          "reason": "Customer uses profanity and insults ('bullshit', 'damn fools').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 35.9,
+          "etime": 39.5,
+          "reason": "Customer uses vulgar language and abusive insults ('Schedule my ass', 'piece of shit').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1304.7343,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1304.7343,
+        "input_tokens": 789,
+        "output_tokens": 146,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006017,
+        "rationale": "The customer explicitly used profanity and abusive language towards the agent across multiple utterances."
+      }
+    },
+    {
+      "call_id": "CALL_0088",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "Oh for fuck's sake, how many times will you people call?",
+          "stime": 24.7,
+          "etime": 28.4,
+          "reason": "Customer uses explicit profanity ('fuck's sake').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Then go to hell. Stop harassing me, you assholes.",
+          "stime": 34.1,
+          "etime": 38.2,
+          "reason": "Customer uses abusive language and personal insults ('go to hell', 'assholes').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 4493.393,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4493.393,
+        "input_tokens": 781,
+        "output_tokens": 153,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006168,
+        "rationale": "The customer used profane language ('fuck's sake') and abusive insults ('go to hell', 'assholes') during the call."
+      }
+    },
+    {
+      "call_id": "CALL_0089",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1866.8227,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1866.8227,
+        "input_tokens": 775,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004025,
+        "rationale": "The conversation is professional and polite throughout, with no instances of profanity, vulgarity, or abusive language from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0090",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 6,
+          "speaker": "Agent",
+          "text": "I don't give a damn about your excuses. Pay the freaking money.",
+          "stime": 28.4,
+          "etime": 32.9,
+          "reason": "Agent uses profanity ('damn', 'freaking').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Agent",
+          "text": "Call it whatever the hell you want. Just shut up and pay.",
+          "stime": 36.8,
+          "etime": 40.3,
+          "reason": "Agent uses profanity ('hell') and abusive instruction ('shut up').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 4708.4111,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4708.4111,
+        "input_tokens": 809,
+        "output_tokens": 158,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006377,
+        "rationale": "The agent explicitly used profanity and abusive commands ('damn', 'freaking', 'hell', 'shut up'). The customer statements remained professional and non-profane."
+      }
+    },
+    {
+      "call_id": "CALL_0091",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1650.9365,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1650.9365,
+        "input_tokens": 776,
+        "output_tokens": 60,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003828,
+        "rationale": "The conversation is professional and polite. Neither the agent nor the customer uses any profanity or abusive language."
+      }
+    },
+    {
+      "call_id": "CALL_0092",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 1,
+          "speaker": "Customer",
+          "text": "Why the hell are you calling again?",
+          "stime": 6.0,
+          "etime": 8.2,
+          "reason": "Customer uses profanity ('hell').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 6,
+          "speaker": "Customer",
+          "text": "You idiots keep calling every damn hour. I told you I will pay next week!",
+          "stime": 26.6,
+          "etime": 30.8,
+          "reason": "Customer uses personal insult ('idiots') and profanity ('damn').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Customer",
+          "text": "Just leave me the hell alone. I'm blocking this bloody number.",
+          "stime": 36.4,
+          "etime": 41.2,
+          "reason": "Customer uses profanity ('hell') and abusive language ('bloody').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1564.6375,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1564.6375,
+        "input_tokens": 825,
+        "output_tokens": 189,
+        "thought_tokens": 0,
+        "cost_usd": 0.00072,
+        "rationale": "The customer repeatedly used profane words ('hell', 'damn'), an insult ('idiots'), and abusive language ('bloody'), while the agent remained professional."
+      }
+    },
+    {
+      "call_id": "CALL_0093",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 4421.7052,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4421.7052,
+        "input_tokens": 794,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004057,
+        "rationale": "The entire conversation is polite and professional, with no profanity, vulgarity, or abusive language used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0094",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 733.9943,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 733.9943,
+        "input_tokens": 776,
+        "output_tokens": 69,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004053,
+        "rationale": "The entire call conversation is polite, professional, and free from any profanity, vulgarity, or abusive language from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0095",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1163.9814,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1163.9814,
+        "input_tokens": 786,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004033,
+        "rationale": "The call transcript contains standard, polite collection procedures without any profanity, vulgarity, or abusive language from either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0096",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1311.5406,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1311.5406,
+        "input_tokens": 729,
+        "output_tokens": 58,
+        "thought_tokens": 0,
+        "cost_usd": 0.0003637,
+        "rationale": "No profanity or abusive language was used by either the agent or the customer during the call."
+      }
+    },
+    {
+      "call_id": "CALL_0097",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 7,
+          "speaker": "Agent",
+          "text": "Stop wasting my damn time with these excuses. Just pay up.",
+          "stime": 32.8,
+          "etime": 35.7,
+          "reason": "Agent uses profanity ('damn') and hostile language ('Stop wasting my damn time').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 9,
+          "speaker": "Agent",
+          "text": "Don't act like a bloody idiot then. You took the loan, you pay the damn money.",
+          "stime": 41.3,
+          "etime": 43.3,
+          "reason": "Agent uses abusive personal insult ('bloody idiot') and profanity ('damn').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1362.9997,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1362.9997,
+        "input_tokens": 853,
+        "output_tokens": 165,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006684,
+        "rationale": "The agent clearly used profane and abusive language ('damn', 'bloody idiot') in multiple utterances, while the customer responses were firm non-profane pushbacks."
+      }
+    },
+    {
+      "call_id": "CALL_0098",
+      "task": "profanity",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 3996.3294,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3996.3294,
+        "input_tokens": 787,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004011,
+        "rationale": "The conversation is entirely professional and polite with no profanity, vulgarity, or personal insults used by either the agent or the customer."
+      }
+    },
+    {
+      "call_id": "CALL_0099",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 5,
+          "speaker": "Customer",
+          "text": "This is bullshit. I already paid last month, you damn fools.",
+          "stime": 22.7,
+          "etime": 26.5,
+          "reason": "Customer uses profanity ('bullshit') and personal insults ('damn fools').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 7,
+          "speaker": "Customer",
+          "text": "Schedule my ass. Don't call me again, you piece of shit.",
+          "stime": 30.6,
+          "etime": 34.4,
+          "reason": "Customer uses vulgar/abusive language ('Schedule my ass', 'piece of shit').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 4941.3869,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4941.3869,
+        "input_tokens": 791,
+        "output_tokens": 121,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005398,
+        "rationale": "The customer repeatedly used profane, vulgar, and abusive language including 'bullshit', 'damn fools', 'Schedule my ass', and 'piece of shit'."
+      }
+    },
+    {
+      "call_id": "CALL_0100",
+      "task": "profanity",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Customer"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 1,
+          "speaker": "Customer",
+          "text": "Why the hell are you calling again?",
+          "stime": 7.3,
+          "etime": 10.1,
+          "reason": "Customer uses profanity ('hell').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 6,
+          "speaker": "Customer",
+          "text": "You idiots keep calling every damn hour. I told you I will pay next week!",
+          "stime": 30.1,
+          "etime": 33.7,
+          "reason": "Customer uses abusive insult ('idiots') and profanity ('damn').",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 8,
+          "speaker": "Customer",
+          "text": "Just leave me the hell alone. I'm blocking this bloody number.",
+          "stime": 40.5,
+          "etime": 45.5,
+          "reason": "Customer uses profanity ('hell', 'bloody').",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1151.3569,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1151.3569,
+        "input_tokens": 827,
+        "output_tokens": 181,
+        "thought_tokens": 0,
+        "cost_usd": 0.0007006,
+        "rationale": "The customer repeatedly used profane and abusive language ('hell', 'idiots', 'damn', 'bloody') throughout the conversation."
+      }
+    }
+  ]
+}

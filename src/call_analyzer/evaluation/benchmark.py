@@ -13,6 +13,7 @@ from call_analyzer.evaluation.metrics import (
     evaluate_compliance_results,
     evaluate_profanity_results,
 )
+from call_analyzer.llm import GeminiClient, GeminiComplianceDetector, GeminiProfanityDetector
 from call_analyzer.ml import MLComplianceDetector, MLProfanityDetector
 from call_analyzer.rule_based import detect_compliance_violation, detect_profanity
 from call_analyzer.schemas import (
@@ -33,12 +34,24 @@ def load_ground_truth(labels_path: str | Path) -> list[dict[str, Any]]:
     return list(payload["calls"])
 
 
-def get_detector(approach: DetectionApproach, task: DetectionTask) -> DetectorFn:
+def get_detector(
+    approach: DetectionApproach,
+    task: DetectionTask,
+    llm_min_interval_sec: float = 0.0,
+) -> DetectorFn:
     """Resolve a callable detector for a given (approach, task) pair."""
     if approach == "rule_based":
         return detect_profanity if task == "profanity" else detect_compliance_violation
     if approach == "ml":
         detector = MLProfanityDetector() if task == "profanity" else MLComplianceDetector()
+        return detector.detect
+    if approach == "llm":
+        client = GeminiClient(min_interval_sec=llm_min_interval_sec)
+        detector = (
+            GeminiProfanityDetector(client=client)
+            if task == "profanity"
+            else GeminiComplianceDetector(client=client)
+        )
         return detector.detect
     raise NotImplementedError(
         f"Detector for approach='{approach}', task='{task}' is not implemented yet."

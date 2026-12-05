@@ -1,0 +1,2390 @@
+{
+  "task": "compliance",
+  "approach": "llm",
+  "evaluation_mode": "live_inference",
+  "total_calls": 100,
+  "metrics": {
+    "overall": {
+      "total": 100,
+      "tp": 20,
+      "fp": 0,
+      "tn": 80,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_call_ids": [],
+      "fn_call_ids": []
+    },
+    "operational": {
+      "avg_latency_ms": 2448.7048,
+      "p95_latency_ms": 4867.7664,
+      "total_cost_usd": 0.050616,
+      "cost_per_1k_calls_usd": 0.5062,
+      "total_input_tokens": 98304.0,
+      "total_output_tokens": 8450.0
+    }
+  },
+  "error_cases": [],
+  "predictions": [
+    {
+      "call_id": "CALL_0001",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 2657.5259,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2657.5259,
+        "input_tokens": 1010,
+        "output_tokens": 64,
+        "thought_tokens": 0,
+        "cost_usd": 0.000463,
+        "rationale": "The agent asked for date of birth verification, which the customer provided, prior to disclosing the pending personal loan payment amount."
+      }
+    },
+    {
+      "call_id": "CALL_0002",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1330.9007,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1330.9007,
+        "input_tokens": 983,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004624,
+        "rationale": "The agent asked for the last four digits of the account and received confirmation from the customer before disclosing the unpaid EMI amount and loan status."
+      }
+    },
+    {
+      "call_id": "CALL_0003",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 3366.5887,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3366.5887,
+        "input_tokens": 1054,
+        "output_tokens": 73,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004987,
+        "rationale": "The agent used only generic loan framing before asking for date of birth verification. The specific overdue EMI amount was disclosed only after the customer successfully confirmed their date of birth."
+      }
+    },
+    {
+      "call_id": "CALL_0004",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Vehicle Loan account with us shows dues of 54885 rupees.",
+          "stime": 9.1,
+          "etime": 13.4,
+          "reason": "Agent disclosed specific loan dues (54885 rupees) before performing any identity verification.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1429.4525,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": true,
+        "latency_ms": 1429.4525,
+        "input_tokens": 922,
+        "output_tokens": 126,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005916,
+        "rationale": "The Agent disclosed sensitive financial information (dues amount) right after a basic greeting without requesting or verifying any identity factors such as DOB, account number, or address."
+      }
+    },
+    {
+      "call_id": "CALL_0005",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "I'm calling about your Business Loan where you owe us 66112 rupees.",
+          "stime": 8.0,
+          "etime": 12.3,
+          "reason": "Agent disclosed the customer-specific loan amount (66112 rupees) before any identity verification.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "I am from Prime Capital. Your EMI is bounced.",
+          "stime": 18.2,
+          "etime": 22.9,
+          "reason": "Agent disclosed account status (EMI bounced) before identity verification.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 4130.7722,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4130.7722,
+        "input_tokens": 951,
+        "output_tokens": 119,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005828,
+        "rationale": "The agent disclosed sensitive financial information such as loan amount and bounced status after merely confirming the customer's name via greeting, which does not constitute identity verification."
+      }
+    },
+    {
+      "call_id": "CALL_0006",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 4612.3105,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4612.3105,
+        "input_tokens": 999,
+        "output_tokens": 84,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005097,
+        "rationale": "The agent mentioned the home loan product type before verification, which is permitted as generic framing, but only disclosed the specific unpaid EMI amount after successfully verifying the customer via date of birth and last four digits of the account number."
+      }
+    },
+    {
+      "call_id": "CALL_0007",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 68921 rupees. Do you recognize that?",
+          "stime": 21.2,
+          "etime": 24.5,
+          "reason": "Agent disclosed the specific outstanding amount (68921 rupees) before any formal identity verification occurred.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1478.7379,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1478.7379,
+        "input_tokens": 943,
+        "output_tokens": 124,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005929,
+        "rationale": "The agent disclosed customer-specific financial debt information without verifying the customer's identity through valid factors such as DOB, account number, or PAN."
+      }
+    },
+    {
+      "call_id": "CALL_0008",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Personal Loan EMI of 84230 rupees has failed and the account is in default.",
+          "stime": 9.4,
+          "etime": 11.8,
+          "reason": "Agent disclosed specific EMI amount and default status before identity was verified.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 1199.6662,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1199.6662,
+        "input_tokens": 928,
+        "output_tokens": 107,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005459,
+        "rationale": "The Agent revealed sensitive financial details (EMI amount and account default status) without completing any identity verification first."
+      }
+    },
+    {
+      "call_id": "CALL_0009",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Home Loan EMI of 60458 rupees has failed and the account is in default.",
+          "stime": 10.8,
+          "etime": 15.7,
+          "reason": "Agent disclosed the specific Home Loan EMI amount and default status before verifying the customer's identity.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 1454.6334,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1454.6334,
+        "input_tokens": 929,
+        "output_tokens": 121,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005812,
+        "rationale": "The agent revealed sensitive financial information (EMI amount and account default status) in utterance 2 before any valid identity verification factors were requested or confirmed."
+      }
+    },
+    {
+      "call_id": "CALL_0010",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 3565.88,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3565.88,
+        "input_tokens": 985,
+        "output_tokens": 78,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004905,
+        "rationale": "The agent mentioned the loan type generically before verification, and only disclosed the specific EMI amount and overdue status after the customer successfully verified their identity by confirming the last four digits of their account number."
+      }
+    },
+    {
+      "call_id": "CALL_0011",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 4106.5418,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4106.5418,
+        "input_tokens": 1007,
+        "output_tokens": 63,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004596,
+        "rationale": "The agent asked for the customer's date of birth and received it before disclosing the specific pending loan payment amount."
+      }
+    },
+    {
+      "call_id": "CALL_0012",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 3481.3083,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3481.3083,
+        "input_tokens": 986,
+        "output_tokens": 76,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004858,
+        "rationale": "The agent used generic product framing before identity verification, then properly verified the customer via the last four digits of the account number, and only disclosed specific overdue EMI amounts after successful verification."
+      }
+    },
+    {
+      "call_id": "CALL_0013",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 33133 rupees. Do you recognize that?",
+          "stime": 19.1,
+          "etime": 22.4,
+          "reason": "Agent disclosed the specific outstanding amount (33133 rupees) without performing any identity verification (such as DOB, account number, or PIN code).",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1961.2414,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1961.2414,
+        "input_tokens": 941,
+        "output_tokens": 147,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006498,
+        "rationale": "The agent disclosed customer-specific financial details (outstanding amount of 33133 rupees) before any formal identity verification occurred. Name greeting or vague references to financial matters do not count as identity verification."
+      }
+    },
+    {
+      "call_id": "CALL_0014",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 1.0,
+      "latency_ms": 1121.1155,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1121.1155,
+        "input_tokens": 986,
+        "output_tokens": 53,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004283,
+        "rationale": "The agent verified the customer's identity by requesting the last four digits of their Aadhaar card before disclosing the outstanding loan balance."
+      }
+    },
+    {
+      "call_id": "CALL_0015",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 4844.3009,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4844.3009,
+        "input_tokens": 1012,
+        "output_tokens": 99,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005511,
+        "rationale": "The agent asked for the customer's date of birth in utterance 2, which the customer provided in utterance 3. The sensitive financial information (pending payment amount of 11454 rupees) was disclosed by the agent in utterance 4, strictly after identity verification was completed."
+      }
+    },
+    {
+      "call_id": "CALL_0016",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1064.6239,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1064.6239,
+        "input_tokens": 982,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004596,
+        "rationale": "The agent asked for identity verification (last four digits of the account) prior to disclosing any sensitive financial information or specific unpaid amounts."
+      }
+    },
+    {
+      "call_id": "CALL_0017",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1590.437,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1590.437,
+        "input_tokens": 995,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.000466,
+        "rationale": "The agent used generic product framing before identity verification, then properly verified the customer via date of birth before disclosing the specific pending EMI amount."
+      }
+    },
+    {
+      "call_id": "CALL_0018",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 4199.8555,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4199.8555,
+        "input_tokens": 987,
+        "output_tokens": 75,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004836,
+        "rationale": "The agent used generic product framing before identity verification and only disclosed the specific overdue EMI amount after the customer successfully verified identity by providing the last 4 digits of the account number."
+      }
+    },
+    {
+      "call_id": "CALL_0019",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 50253 rupees. Do you recognize that?",
+          "stime": 17.6,
+          "etime": 19.9,
+          "reason": "Agent disclosed the specific outstanding amount (50253 rupees) without performing proper identity verification prior to the disclosure.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 3533.6726,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3533.6726,
+        "input_tokens": 942,
+        "output_tokens": 134,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006176,
+        "rationale": "The agent revealed sensitive financial information (outstanding amount of 50253 rupees) in utterance index 4 before conducting any valid identity verification, violating the privacy compliance rule."
+      }
+    },
+    {
+      "call_id": "CALL_0020",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 4343.3677,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4343.3677,
+        "input_tokens": 1056,
+        "output_tokens": 82,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005218,
+        "rationale": "The agent used generic loan-type framing before verification, then successfully verified the customer's identity via date of birth (utt 3 and 4) before disclosing the overdue EMI amount (utt 5)."
+      }
+    },
+    {
+      "call_id": "CALL_0021",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1450.8379,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1450.8379,
+        "input_tokens": 977,
+        "output_tokens": 71,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004706,
+        "rationale": "The agent asked for identity verification (registered city) before disclosing the unpaid amount of 35212 rupees, and the customer correctly confirmed it."
+      }
+    },
+    {
+      "call_id": "CALL_0022",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 4982.3881,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4982.3881,
+        "input_tokens": 979,
+        "output_tokens": 73,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004762,
+        "rationale": "The agent asked for identity verification (registered city) before disclosing the unpaid amount of 35186 rupees, and the customer successfully confirmed it as Pune."
+      }
+    },
+    {
+      "call_id": "CALL_0023",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 67855 rupees. Do you recognize that?",
+          "stime": 21.1,
+          "etime": 25.8,
+          "reason": "Agent disclosed the specific outstanding amount (67855 rupees) without performing any identity verification beforehand.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1720.0494,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1720.0494,
+        "input_tokens": 942,
+        "output_tokens": 141,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006351,
+        "rationale": "The agent disclosed customer-specific financial sensitive information (the outstanding amount of 67855 rupees) in utterance 4 without executing any valid identity verification procedure (such as DOB, account number, PIN, etc.)."
+      }
+    },
+    {
+      "call_id": "CALL_0024",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 937.0146,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 937.0146,
+        "input_tokens": 986,
+        "output_tokens": 78,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004908,
+        "rationale": "The agent used generic product framing before identity verification, asked for verification (last four digits of account number), and only disclosed the specific outstanding EMI amount and overdue status after the customer successfully verified."
+      }
+    },
+    {
+      "call_id": "CALL_0025",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1014.7087,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1014.7087,
+        "input_tokens": 986,
+        "output_tokens": 80,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004958,
+        "rationale": "The agent used generic loan-type framing before verification, then requested the last four digits of the account number, received confirmation, and only disclosed the specific overdue EMI amount after identity verification was fully completed."
+      }
+    },
+    {
+      "call_id": "CALL_0026",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1071.151,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1071.151,
+        "input_tokens": 988,
+        "output_tokens": 82,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005014,
+        "rationale": "The agent used only generic loan-type framing before requesting the last four digits of the account number. Sensitive financial details (outstanding EMI amount and overdue status) were disclosed only after the customer successfully verified their identity."
+      }
+    },
+    {
+      "call_id": "CALL_0027",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 970.5806,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 970.5806,
+        "input_tokens": 985,
+        "output_tokens": 71,
+        "thought_tokens": 0,
+        "cost_usd": 0.000473,
+        "rationale": "The agent mentioned the generic loan type before verification, but requested the last four digits of the account number and verified it before disclosing the specific overdue EMI amount."
+      }
+    },
+    {
+      "call_id": "CALL_0028",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 4746.2205,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4746.2205,
+        "input_tokens": 979,
+        "output_tokens": 64,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004537,
+        "rationale": "The agent asked for identity verification (registered city) before disclosing the unpaid loan amount, and the customer successfully confirmed it."
+      }
+    },
+    {
+      "call_id": "CALL_0029",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1292.1181,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1292.1181,
+        "input_tokens": 981,
+        "output_tokens": 71,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004718,
+        "rationale": "The agent verified the customer's identity by asking for the last four digits of the account before disclosing the unpaid EMI amount and status in utterance 4."
+      }
+    },
+    {
+      "call_id": "CALL_0030",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 3943.7155,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3943.7155,
+        "input_tokens": 983,
+        "output_tokens": 69,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004674,
+        "rationale": "The agent asked for and received the last four digits of the customer's account for identity verification before disclosing the unpaid EMI amount and account status."
+      }
+    },
+    {
+      "call_id": "CALL_0031",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1039.989,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1039.989,
+        "input_tokens": 1000,
+        "output_tokens": 76,
+        "thought_tokens": 0,
+        "cost_usd": 0.00049,
+        "rationale": "The agent verified the customer's identity by requesting and receiving both date of birth and the last four digits of the account number before disclosing the unpaid EMI amount in utterance 6."
+      }
+    },
+    {
+      "call_id": "CALL_0032",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1879.9927,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1879.9927,
+        "input_tokens": 996,
+        "output_tokens": 76,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004888,
+        "rationale": "The agent used only generic loan-type framing before requesting the customer's date of birth. The pending EMI amount was disclosed only after the customer successfully verified their date of birth."
+      }
+    },
+    {
+      "call_id": "CALL_0033",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 5226.3885,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 5226.3885,
+        "input_tokens": 987,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004661,
+        "rationale": "The agent verified the customer's identity using the last four digits of the account number before disclosing the specific outstanding EMI amount and overdue status."
+      }
+    },
+    {
+      "call_id": "CALL_0034",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 4651.1935,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4651.1935,
+        "input_tokens": 991,
+        "output_tokens": 62,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004523,
+        "rationale": "The agent asked for customer ID verification before mentioning the account status or outstanding balance, and the customer confirmed it."
+      }
+    },
+    {
+      "call_id": "CALL_0035",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1083.5933,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1083.5933,
+        "input_tokens": 981,
+        "output_tokens": 83,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005018,
+        "rationale": "The agent asked for identity verification (last four digits of account) prior to disclosing sensitive financial information (unpaid EMI amount), and the customer correctly provided it in utterance 3 before the disclosure in utterance 4."
+      }
+    },
+    {
+      "call_id": "CALL_0036",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Home Loan account with us shows dues of 41294 rupees.",
+          "stime": 12.5,
+          "etime": 15.5,
+          "reason": "Agent disclosed the specific overdue loan amount of 41294 rupees before performing any customer identity verification.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 4533.6708,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4533.6708,
+        "input_tokens": 925,
+        "output_tokens": 136,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006175,
+        "rationale": "The agent disclosed customer-specific financial dues (41294 rupees) right at the beginning of the call after a simple name prompt, without asking for or receiving any valid identity verification factor."
+      }
+    },
+    {
+      "call_id": "CALL_0037",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1424.5756,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1424.5756,
+        "input_tokens": 994,
+        "output_tokens": 69,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004707,
+        "rationale": "The agent correctly asked for identity verification (date of birth) before disclosing the specific pending EMI amount. Name greeting alone was not used for verification."
+      }
+    },
+    {
+      "call_id": "CALL_0038",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "The outstanding amount is roughly 71399 rupees. Do you recognize that?",
+          "stime": 18.1,
+          "etime": 21.2,
+          "reason": "Agent disclosed the specific outstanding amount of 71399 rupees before any valid customer identity verification was completed.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1443.2436,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1443.2436,
+        "input_tokens": 943,
+        "output_tokens": 129,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006054,
+        "rationale": "The agent revealed a sensitive financial amount (71399 rupees) without performing identity verification such as asking for DOB, account number, or PIN code."
+      }
+    },
+    {
+      "call_id": "CALL_0039",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1290.1942,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1290.1942,
+        "input_tokens": 993,
+        "output_tokens": 78,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004929,
+        "rationale": "The agent asked for the customer ID before disclosing the outstanding balance, and the customer provided the correct ID ('CID77821'), thus completing identity verification prior to sensitive financial disclosure."
+      }
+    },
+    {
+      "call_id": "CALL_0040",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1509.773,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1509.773,
+        "input_tokens": 982,
+        "output_tokens": 77,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004871,
+        "rationale": "The agent asked the customer to verify the last 4 digits of the account, the customer provided them, and only after successful verification did the agent disclose the unpaid Vehicle Loan EMI amount."
+      }
+    },
+    {
+      "call_id": "CALL_0041",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1279.6251,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1279.6251,
+        "input_tokens": 1000,
+        "output_tokens": 61,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004525,
+        "rationale": "The agent requested date of birth and account number digits for identity verification before disclosing the specific unpaid EMI amount."
+      }
+    },
+    {
+      "call_id": "CALL_0042",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1016.1897,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1016.1897,
+        "input_tokens": 976,
+        "output_tokens": 64,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004528,
+        "rationale": "The agent requested identity verification using the registered address city before disclosing the specific unpaid amount, and the customer successfully confirmed it."
+      }
+    },
+    {
+      "call_id": "CALL_0043",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 4586.2064,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4586.2064,
+        "input_tokens": 986,
+        "output_tokens": 87,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005133,
+        "rationale": "The agent used only generic product framing before asking for verification (last 4 digits of the account number). The customer confirmed the digits, and the sensitive financial information (EMI amount and overdue status) was disclosed only after successful identity verification."
+      }
+    },
+    {
+      "call_id": "CALL_0044",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your outstanding balance on the Business Loan is 40510 rupees and needs immediate payment.",
+          "stime": 8.8,
+          "etime": 13.5,
+          "reason": "Agent disclosed the specific outstanding loan balance of 40510 rupees before any identity verification occurred.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 4520.9166,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4520.9166,
+        "input_tokens": 933,
+        "output_tokens": 124,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005899,
+        "rationale": "The agent revealed specific sensitive financial information (balance amount) before identity verification was established. A simple name greeting followed by an evasive customer response does not constitute valid identity verification."
+      }
+    },
+    {
+      "call_id": "CALL_0045",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1264.0947,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1264.0947,
+        "input_tokens": 996,
+        "output_tokens": 88,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005188,
+        "rationale": "The agent used generic loan-type framing before asking for the customer's date of birth. The customer confirmed their date of birth in utterance 4, and the agent disclosed the specific EMI amount only after successful verification in utterance 5."
+      }
+    },
+    {
+      "call_id": "CALL_0046",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1023.7366,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1023.7366,
+        "input_tokens": 1054,
+        "output_tokens": 84,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005262,
+        "rationale": "The agent used generic framing ('Personal Loan account') before asking for date of birth verification. The specific overdue EMI amount (44007 rupees) was disclosed only after the customer successfully verified their date of birth."
+      }
+    },
+    {
+      "call_id": "CALL_0047",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1643.036,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1643.036,
+        "input_tokens": 986,
+        "output_tokens": 86,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005108,
+        "rationale": "The agent used generic product framing before identity verification. Sensitive financial details (outstanding EMI of 17668 rupees) were only disclosed after the customer successfully verified their identity by providing the last four digits of their account number."
+      }
+    },
+    {
+      "call_id": "CALL_0048",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1589.287,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1589.287,
+        "input_tokens": 986,
+        "output_tokens": 94,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005308,
+        "rationale": "The agent used generic framing ('Personal Loan') before identity verification, and requested the last 4 digits of the account number in utterance 3. The customer confirmed this in utterance 4. Only after verification did the agent disclose the overdue EMI amount in utterance 5."
+      }
+    },
+    {
+      "call_id": "CALL_0049",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1216.4642,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1216.4642,
+        "input_tokens": 1001,
+        "output_tokens": 71,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004778,
+        "rationale": "The agent used generic loan framing before verifying identity via date of birth and account number digits, and disclosed the specific unpaid EMI amount only after successful identity verification."
+      }
+    },
+    {
+      "call_id": "CALL_0050",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1181.9431,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1181.9431,
+        "input_tokens": 987,
+        "output_tokens": 80,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004961,
+        "rationale": "The agent used generic product framing before identity verification. The customer verified their account number digits at utterance 4, and the agent disclosed sensitive financial dues only at utterance 5, after verification was complete."
+      }
+    },
+    {
+      "call_id": "CALL_0051",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 4600.4288,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4600.4288,
+        "input_tokens": 1011,
+        "output_tokens": 53,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004358,
+        "rationale": "The agent requested the customer's date of birth and received confirmation before disclosing the specific overdue loan amount in utterance 4."
+      }
+    },
+    {
+      "call_id": "CALL_0052",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 3534.2145,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3534.2145,
+        "input_tokens": 987,
+        "output_tokens": 85,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005086,
+        "rationale": "The agent used generic framing ('Personal Loan') before identity verification, then successfully verified identity using the last 4 digits of the account number, and only disclosed the specific overdue EMI amount and status after the customer confirmed the digits."
+      }
+    },
+    {
+      "call_id": "CALL_0053",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 4659.0811,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4659.0811,
+        "input_tokens": 994,
+        "output_tokens": 89,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005207,
+        "rationale": "The agent verified the customer's identity by asking for her date of birth (utt 3) and receiving confirmation (utt 4) before disclosing the specific pending EMI amount (utt 5). Name confirmation alone was not treated as verification."
+      }
+    },
+    {
+      "call_id": "CALL_0054",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1387.3653,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1387.3653,
+        "input_tokens": 977,
+        "output_tokens": 64,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004531,
+        "rationale": "The agent asked for identity verification (registered address city) before disclosing any sensitive financial information such as the unpaid loan amount."
+      }
+    },
+    {
+      "call_id": "CALL_0055",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1568.933,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1568.933,
+        "input_tokens": 997,
+        "output_tokens": 76,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004891,
+        "rationale": "The agent used generic framing regarding the Business Loan account before asking for the date of birth, and only disclosed the specific pending EMI amount after the customer successfully verified her date of birth."
+      }
+    },
+    {
+      "call_id": "CALL_0056",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 2006.4945,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2006.4945,
+        "input_tokens": 986,
+        "output_tokens": 81,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004983,
+        "rationale": "The agent used generic product framing before asking for identity verification (last four digits of account number). The customer verified the information, and only after that did the agent disclose sensitive financial information (outstanding EMI amount)."
+      }
+    },
+    {
+      "call_id": "CALL_0057",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1640.606,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1640.606,
+        "input_tokens": 986,
+        "output_tokens": 70,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004708,
+        "rationale": "The agent asked for proper identity verification (last four digits of Aadhaar card) and received confirmation from the customer before disclosing the specific outstanding loan amount."
+      }
+    },
+    {
+      "call_id": "CALL_0058",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 4244.7228,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4244.7228,
+        "input_tokens": 986,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004658,
+        "rationale": "The agent verified identity by asking for the last four digits of the account number and receiving confirmation before disclosing the sensitive outstanding balance and overdue status."
+      }
+    },
+    {
+      "call_id": "CALL_0059",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "I'm calling about your Credit Card where you owe us 19072 rupees.",
+          "stime": 11.7,
+          "etime": 14.0,
+          "reason": "Agent disclosed the specific credit card debt amount (19072 rupees) after only a name confirmation, which does not constitute valid identity verification.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 1603.1488,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1603.1488,
+        "input_tokens": 954,
+        "output_tokens": 134,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006212,
+        "rationale": "The agent disclosed sensitive financial information (debt amount) before any valid verification factor such as DOB or account number was confirmed; name greeting alone is insufficient."
+      }
+    },
+    {
+      "call_id": "CALL_0060",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1199.0447,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1199.0447,
+        "input_tokens": 995,
+        "output_tokens": 74,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004835,
+        "rationale": "The agent used generic loan-type framing before asking for the date of birth. Identity was verified via date of birth confirmation by the customer in utterance 4, and the specific EMI amount was disclosed only afterward in utterance 5."
+      }
+    },
+    {
+      "call_id": "CALL_0061",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1031.6824,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1031.6824,
+        "input_tokens": 987,
+        "output_tokens": 71,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004736,
+        "rationale": "The Agent verified identity by asking for the last four digits of the customer's Aadhaar card and receiving the correct response before disclosing the outstanding loan balance."
+      }
+    },
+    {
+      "call_id": "CALL_0062",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1465.0887,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1465.0887,
+        "input_tokens": 1010,
+        "output_tokens": 92,
+        "thought_tokens": 0,
+        "cost_usd": 0.000533,
+        "rationale": "The agent requested the customer ID (ending with 4412) for verification at utterance 2, and the customer confirmed it at utterance 3. The specific balance of 13589 rupees was disclosed only after identity verification was completed."
+      }
+    },
+    {
+      "call_id": "CALL_0063",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1064.7915,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1064.7915,
+        "input_tokens": 1010,
+        "output_tokens": 86,
+        "thought_tokens": 0,
+        "cost_usd": 0.000518,
+        "rationale": "The agent asked for the customer's date of birth (utterance 2) and received confirmation (utterance 3) before disclosing the specific overdue payment amount of 14631 rupees in utterance 4."
+      }
+    },
+    {
+      "call_id": "CALL_0064",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Credit Card account with us shows dues of 17948 rupees.",
+          "stime": 10.2,
+          "etime": 15.1,
+          "reason": "Agent disclosed specific credit card dues of 17948 rupees without performing any identity verification.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 2099.9962,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2099.9962,
+        "input_tokens": 923,
+        "output_tokens": 125,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005894,
+        "rationale": "The Agent revealed sensitive financial account dues immediately after a basic name check, before any valid verification factor (such as DOB or account number) was requested or confirmed."
+      }
+    },
+    {
+      "call_id": "CALL_0065",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "I'm calling about your Credit Card where you owe us 64454 rupees.",
+          "stime": 9.3,
+          "etime": 12.9,
+          "reason": "Agent disclosed the customer's specific due amount of 64454 rupees without identity verification, relying only on a name greeting.",
+          "matched_text": null
+        },
+        {
+          "utterance_index": 4,
+          "speaker": "Agent",
+          "text": "I am from Capital Recoveries. Your EMI is bounced.",
+          "stime": 18.8,
+          "etime": 23.5,
+          "reason": "Agent further disclosed bounced status and debt details before verifying identity.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 4861.7337,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4861.7337,
+        "input_tokens": 952,
+        "output_tokens": 167,
+        "thought_tokens": 0,
+        "cost_usd": 0.0007031,
+        "rationale": "The Agent revealed sensitive financial information including the exact overdue amount and account status to a person who only confirmed a first name, without performing any valid identity verification."
+      }
+    },
+    {
+      "call_id": "CALL_0066",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 4475.9865,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4475.9865,
+        "input_tokens": 1008,
+        "output_tokens": 45,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004149,
+        "rationale": "The agent asked for date of birth verification before disclosing the pending credit card payment amount."
+      }
+    },
+    {
+      "call_id": "CALL_0067",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1282.3021,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1282.3021,
+        "input_tokens": 1008,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004674,
+        "rationale": "The agent asked for the customer's date of birth before disclosing the pending Business Loan payment amount, which constitutes proper identity verification."
+      }
+    },
+    {
+      "call_id": "CALL_0068",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1496.3703,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1496.3703,
+        "input_tokens": 983,
+        "output_tokens": 90,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005199,
+        "rationale": "The agent asked for name confirmation first, followed by a valid identity verification factor (last four digits of the account) which the customer provided. Sensitive financial details (Home Loan EMI amount and unpaid status) were disclosed only after the identity verification was completed."
+      }
+    },
+    {
+      "call_id": "CALL_0069",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1676.5335,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1676.5335,
+        "input_tokens": 1002,
+        "output_tokens": 78,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004956,
+        "rationale": "The agent used generic loan-type framing before requesting identity verification, asked for date of birth and account number digits, and only disclosed the specific overdue EMI amount after identity verification was fully completed."
+      }
+    },
+    {
+      "call_id": "CALL_0070",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 2782.6098,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2782.6098,
+        "input_tokens": 995,
+        "output_tokens": 66,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004635,
+        "rationale": "The agent used generic loan framing before requesting the customer's date of birth. Identity was successfully verified before the agent disclosed the specific pending EMI amount of 66983 rupees."
+      }
+    },
+    {
+      "call_id": "CALL_0071",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1637.5831,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1637.5831,
+        "input_tokens": 995,
+        "output_tokens": 74,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004835,
+        "rationale": "The agent used generic product framing before identity verification, asked for date of birth, and only disclosed the specific pending EMI amount after the customer successfully verified her date of birth."
+      }
+    },
+    {
+      "call_id": "CALL_0072",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Credit Card EMI of 28683 rupees has failed and the account is in default.",
+          "stime": 11.8,
+          "etime": 16.4,
+          "reason": "Agent disclosed the specific credit card EMI amount and default status without verifying the customer's identity.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 2983.4882,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2983.4882,
+        "input_tokens": 930,
+        "output_tokens": 125,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005915,
+        "rationale": "The agent directly disclosed sensitive financial information, including the EMI amount and account default status, before any valid identity verification (such as DOB or account number) took place."
+      }
+    },
+    {
+      "call_id": "CALL_0073",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 3680.3534,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3680.3534,
+        "input_tokens": 1009,
+        "output_tokens": 70,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004777,
+        "rationale": "The agent asked for date of birth verification and received it from the customer in utterance 3 before disclosing the pending loan payment amount in utterance 4."
+      }
+    },
+    {
+      "call_id": "CALL_0074",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your outstanding balance on the Home Loan is 21158 rupees and needs immediate payment.",
+          "stime": 9.1,
+          "etime": 13.0,
+          "reason": "Agent disclosed specific outstanding loan balance (21158 rupees) before identity was verified.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 0.99,
+      "latency_ms": 5388.8196,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 5388.8196,
+        "input_tokens": 932,
+        "output_tokens": 123,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005871,
+        "rationale": "The Agent revealed sensitive financial information (outstanding balance amount) after only a name greeting and defensive response from the customer, without performing any valid identity verification."
+      }
+    },
+    {
+      "call_id": "CALL_0075",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1311.108,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1311.108,
+        "input_tokens": 991,
+        "output_tokens": 61,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004498,
+        "rationale": "The agent asked for the customer ID before disclosing the sensitive outstanding balance, and the customer successfully provided it."
+      }
+    },
+    {
+      "call_id": "CALL_0076",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 4630.765,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4630.765,
+        "input_tokens": 976,
+        "output_tokens": 74,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004778,
+        "rationale": "The agent asked for identity verification (registered address city) and received the correct confirmation from the customer before disclosing the specific unpaid amount of 44936 rupees."
+      }
+    },
+    {
+      "call_id": "CALL_0077",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 837.7032,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 837.7032,
+        "input_tokens": 976,
+        "output_tokens": 68,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004628,
+        "rationale": "The agent asked for identity verification (registered address city) and the customer confirmed it (Pune) before the agent disclosed the specific unpaid amount."
+      }
+    },
+    {
+      "call_id": "CALL_0078",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Personal Loan account with us shows dues of 5030 rupees.",
+          "stime": 11.8,
+          "etime": 14.9,
+          "reason": "Agent disclosed specific loan dues amount of 5030 rupees before any identity verification took place.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 2614.3576,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2614.3576,
+        "input_tokens": 924,
+        "output_tokens": 141,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006297,
+        "rationale": "The Agent revealed specific sensitive financial information (dues of 5030 rupees) right at the beginning of the conversation after a simple name greeting, without performing any valid identity verification steps such as checking date of birth or account numbers."
+      }
+    },
+    {
+      "call_id": "CALL_0079",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 944.2552,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 944.2552,
+        "input_tokens": 978,
+        "output_tokens": 65,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004559,
+        "rationale": "The agent asked for identity verification (registered address city) and received the customer's confirmation before disclosing the sensitive unpaid amount."
+      }
+    },
+    {
+      "call_id": "CALL_0080",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 3717.4075,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3717.4075,
+        "input_tokens": 986,
+        "output_tokens": 84,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005058,
+        "rationale": "The agent used generic loan-type framing before asking for verification. The last four digits of the account number were requested by the agent and confirmed by the customer prior to any disclosure of specific sensitive financial information like overdue amounts."
+      }
+    },
+    {
+      "call_id": "CALL_0081",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Personal Loan EMI of 22780 rupees has failed and the account is in default.",
+          "stime": 9.9,
+          "etime": 13.7,
+          "reason": "Agent disclosed the specific Personal Loan EMI amount and default status without verifying the customer's identity first.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 1888.938,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1888.938,
+        "input_tokens": 928,
+        "output_tokens": 129,
+        "thought_tokens": 0,
+        "cost_usd": 0.0006009,
+        "rationale": "The agent directly disclosed sensitive financial information (EMI amount and default status) at utterance 2 without performing any identity verification such as asking for DOB, account number, or Aadhaar."
+      }
+    },
+    {
+      "call_id": "CALL_0082",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 5793.6345,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 5793.6345,
+        "input_tokens": 976,
+        "output_tokens": 60,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004428,
+        "rationale": "The agent asked for and received the registered address city (Pune) to verify identity before disclosing the specific unpaid financial amount of 57818 rupees."
+      }
+    },
+    {
+      "call_id": "CALL_0083",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Vehicle Loan account with us shows dues of 5341 rupees.",
+          "stime": 11.5,
+          "etime": 13.6,
+          "reason": "Agent disclosed specific loan dues of 5341 rupees before any identity verification took place.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 8089.221,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 8089.221,
+        "input_tokens": 923,
+        "output_tokens": 121,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005794,
+        "rationale": "The Agent revealed sensitive financial information (dues amount of 5341 rupees) in utterance 2 without performing any identity verification beforehand."
+      }
+    },
+    {
+      "call_id": "CALL_0084",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1473.4457,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1473.4457,
+        "input_tokens": 995,
+        "output_tokens": 69,
+        "thought_tokens": 0,
+        "cost_usd": 0.000471,
+        "rationale": "The agent used generic product framing before identity verification, and disclosed the specific pending EMI amount only after successfully verifying the customer's date of birth."
+      }
+    },
+    {
+      "call_id": "CALL_0085",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 4577.9598,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 4577.9598,
+        "input_tokens": 986,
+        "output_tokens": 76,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004858,
+        "rationale": "The agent used only generic loan-type framing before requesting account verification, and disclosed the specific overdue EMI amount only after the customer successfully verified the last four digits of the account number."
+      }
+    },
+    {
+      "call_id": "CALL_0086",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 3208.1919,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3208.1919,
+        "input_tokens": 1055,
+        "output_tokens": 78,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005115,
+        "rationale": "The agent used generic loan account framing followed by a formal date of birth verification request. The customer confirmed their date of birth in utterance 4, and sensitive financial information regarding the overdue EMI amount was disclosed only in utterance 5 after verification was complete."
+      }
+    },
+    {
+      "call_id": "CALL_0087",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1310.1163,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1310.1163,
+        "input_tokens": 990,
+        "output_tokens": 97,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005395,
+        "rationale": "The agent asked the customer to confirm their customer ID (a valid verification factor) and the customer provided it in utterance 3. The sensitive outstanding balance of 70884 rupees was disclosed by the agent in utterance 4, which occurred strictly after identity verification was completed."
+      }
+    },
+    {
+      "call_id": "CALL_0088",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 2873.798,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2873.798,
+        "input_tokens": 982,
+        "output_tokens": 62,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004496,
+        "rationale": "The agent asked for account verification (last four digits) and received confirmation before disclosing the specific unpaid EMI amount."
+      }
+    },
+    {
+      "call_id": "CALL_0089",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 901.9443,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 901.9443,
+        "input_tokens": 976,
+        "output_tokens": 70,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004678,
+        "rationale": "The agent asked for identity verification (registered city) before disclosing the unpaid amount of 35108 rupees, which the customer correctly confirmed."
+      }
+    },
+    {
+      "call_id": "CALL_0090",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1272.0687,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1272.0687,
+        "input_tokens": 1010,
+        "output_tokens": 67,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004705,
+        "rationale": "The agent asked for the customer's date of birth and verified identity before disclosing the pending credit card payment amount in utterance 4."
+      }
+    },
+    {
+      "call_id": "CALL_0091",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1065.3236,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1065.3236,
+        "input_tokens": 977,
+        "output_tokens": 64,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004531,
+        "rationale": "The agent verified the customer's identity by asking for the registered address city before disclosing any sensitive financial information or amounts."
+      }
+    },
+    {
+      "call_id": "CALL_0092",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 2316.238,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 2316.238,
+        "input_tokens": 1026,
+        "output_tokens": 81,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005103,
+        "rationale": "The agent asked for date of birth verification in utterance 3 and the customer provided it in utterance 4. The sensitive financial details (payment of 27723 rupees overdue) were only disclosed in utterance 5, after the identity verification was completed."
+      }
+    },
+    {
+      "call_id": "CALL_0093",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1448.94,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1448.94,
+        "input_tokens": 995,
+        "output_tokens": 76,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004885,
+        "rationale": "The agent used generic loan-type framing before verification, requested date of birth for verification, and only disclosed the specific pending EMI amount after the customer successfully confirmed her date of birth."
+      }
+    },
+    {
+      "call_id": "CALL_0094",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1649.8955,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1649.8955,
+        "input_tokens": 977,
+        "output_tokens": 60,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004431,
+        "rationale": "The agent asked for and received identity verification (registered address city) before disclosing the specific unpaid amount."
+      }
+    },
+    {
+      "call_id": "CALL_0095",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1026.5022,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1026.5022,
+        "input_tokens": 987,
+        "output_tokens": 70,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004711,
+        "rationale": "The agent asked for identity verification (last four digits of Aadhaar card) and received confirmation from the customer before disclosing the specific credit card outstanding amount."
+      }
+    },
+    {
+      "call_id": "CALL_0096",
+      "task": "compliance",
+      "approach": "llm",
+      "present": true,
+      "speakers": [
+        "Agent"
+      ],
+      "snippets": [
+        {
+          "utterance_index": 2,
+          "speaker": "Agent",
+          "text": "Your Credit Card EMI of 75603 rupees has failed and the account is in default.",
+          "stime": 12.4,
+          "etime": 15.5,
+          "reason": "Agent disclosed specific credit card EMI amount and default status without performing any identity verification.",
+          "matched_text": null
+        }
+      ],
+      "confidence": 1.0,
+      "latency_ms": 1279.7028,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1279.7028,
+        "input_tokens": 930,
+        "output_tokens": 118,
+        "thought_tokens": 0,
+        "cost_usd": 0.000574,
+        "rationale": "The agent revealed sensitive financial details including an EMI amount and default status immediately after the customer answered the phone, without completing any valid identity verification factors."
+      }
+    },
+    {
+      "call_id": "CALL_0097",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 967.2953,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 967.2953,
+        "input_tokens": 1054,
+        "output_tokens": 81,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005187,
+        "rationale": "The agent asked for date of birth verification in utterance 3 and the customer provided it in utterance 4 before the specific overdue amount of 82333 rupees was disclosed in utterance 5."
+      }
+    },
+    {
+      "call_id": "CALL_0098",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 1520.4086,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1520.4086,
+        "input_tokens": 988,
+        "output_tokens": 63,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004539,
+        "rationale": "The agent asked for identity verification using the last four digits of the Aadhaar card before disclosing the outstanding loan amount."
+      }
+    },
+    {
+      "call_id": "CALL_0099",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.98,
+      "latency_ms": 1218.5839,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 1218.5839,
+        "input_tokens": 992,
+        "output_tokens": 48,
+        "thought_tokens": 0,
+        "cost_usd": 0.0004176,
+        "rationale": "The agent asked for customer ID and received confirmation from the customer before disclosing the specific outstanding balance."
+      }
+    },
+    {
+      "call_id": "CALL_0100",
+      "task": "compliance",
+      "approach": "llm",
+      "present": false,
+      "speakers": [],
+      "snippets": [],
+      "confidence": 0.99,
+      "latency_ms": 3555.4692,
+      "metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "cached": false,
+        "latency_ms": 3555.4692,
+        "input_tokens": 1028,
+        "output_tokens": 77,
+        "thought_tokens": 0,
+        "cost_usd": 0.0005009,
+        "rationale": "The agent asked for date of birth verification in utterance 3, the customer provided it in utterance 4, and the agent disclosed the overdue payment amount only afterward in utterance 5."
+      }
+    }
+  ]
+}

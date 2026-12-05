@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 from call_analyzer.evaluation import (
+    get_detector,
     load_ground_truth,
     run_task_benchmark,
     save_benchmark_outputs,
@@ -49,6 +50,12 @@ def main() -> int:
     parser.add_argument("--raw-dir", type=Path, default=DEFAULT_RAW_DIR)
     parser.add_argument("--labels-path", type=Path, default=DEFAULT_LABELS_PATH)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
+    parser.add_argument(
+        "--llm-delay",
+        type=float,
+        default=4.2,
+        help="Minimum seconds between live Gemini API calls (default 4.2s for 15 RPM free tier).",
+    )
     args = parser.parse_args()
 
     conversations = load_conversations_from_dir(args.raw_dir)
@@ -57,7 +64,18 @@ def main() -> int:
     reports = []
     for task in _resolve_tasks(args.tasks):
         for approach in _resolve_approaches(args.approaches):
-            report = run_task_benchmark(conversations, ground_truth, task=task, approach=approach)
+            custom_detector = (
+                get_detector("llm", task, llm_min_interval_sec=args.llm_delay)
+                if approach == "llm"
+                else None
+            )
+            report = run_task_benchmark(
+                conversations,
+                ground_truth,
+                task=task,
+                approach=approach,
+                detector=custom_detector,
+            )
             reports.append(report)
 
             overall = report["metrics"]["overall"]

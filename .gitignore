@@ -24,6 +24,9 @@ dist/
 !.env.example
 .streamlit/secrets.toml
 
+# Local LLM response cache
+data/llm_cache/
+
 # OS / Editor artifacts
 .DS_Store
 Thumbs.db
