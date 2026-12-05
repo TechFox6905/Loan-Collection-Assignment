@@ -1,0 +1,36 @@
+task,approach,call_id,error_type,truth_present,pred_present,truth_speakers,pred_speakers,confidence,snippets
+profanity,rule_based,CALL_0001,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0003,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0011,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0015,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0020,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0046,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0051,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0063,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0066,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0067,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0073,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0086,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0090,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0092,FN,True,False,Customer,,0.92,
+profanity,rule_based,CALL_0097,FN,True,False,Agent,,0.92,
+profanity,rule_based,CALL_0100,FN,True,False,Customer,,0.92,
+compliance,rule_based,CALL_0004,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0005,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0007,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0013,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0019,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0023,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0034,FP,False,True,,Agent,0.95,[Agent] Your outstanding balance is 28121 rupees.
+compliance,rule_based,CALL_0036,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0038,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0039,FP,False,True,,Agent,0.95,[Agent] Your outstanding balance is 13966 rupees.
+compliance,rule_based,CALL_0059,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0064,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0065,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0075,FP,False,True,,Agent,0.95,[Agent] Your outstanding balance is 60872 rupees.
+compliance,rule_based,CALL_0078,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0083,FN,True,False,Agent,,0.92,
+compliance,rule_based,CALL_0087,FP,False,True,,Agent,0.95,[Agent] Your outstanding balance is 70884 rupees.
+compliance,rule_based,CALL_0099,FP,False,True,,Agent,0.95,[Agent] Your outstanding balance is 29009 rupees.
+compliance,ml,CALL_0062,FP,False,True,,Agent,0.8892,[Agent] You owe 13589 rupees. Why are you delaying payment again?
