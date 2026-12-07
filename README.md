@@ -107,13 +107,15 @@ uv run pytest -v
 |---|---|---:|---:|---:|---:|---:|---:|
 | **Profanity** | Rule-Based (Generic Regex) | 0.8400 | 1.0000 | 0.4667 | **0.6364** | 0.04 ms | \$0.0000 |
 | **Profanity** | ML (5-Fold OOF) | 1.0000 | 1.0000 | 1.0000 | **1.0000** | 5.81 ms | \$0.0000 |
+| **Profanity** | ML (Template-Grouped CV) | 0.8500 | 1.0000 | 0.5000 | **0.6667** | 5.47 ms | \$0.0000 |
 | **Profanity** | Gemini (`gemini-3.5-flash-lite`) | 1.0000 | 1.0000 | 1.0000 | **1.0000** | 1880.81 ms | \$0.4674 |
 | **Compliance** | Rule-Based (Generic Regex) | 0.8200 | 0.5833 | 0.3500 | **0.4375** | 0.02 ms | \$0.0000 |
 | **Compliance** | ML (5-Fold OOF) | 0.9900 | 0.9524 | 1.0000 | **0.9756** | 9.70 ms | \$0.0000 |
+| **Compliance** | ML (Template-Grouped CV) | 0.8200 | 0.5263 | 1.0000 | **0.6897** | 9.22 ms | \$0.0000 |
 | **Compliance** | Gemini (`gemini-3.5-flash-lite`) | 1.0000 | 1.0000 | 1.0000 | **1.0000** | 2448.70 ms | \$0.5062 |
 
 - **Rule-Based Generalization Note:** An untuned first-pass generic regex baseline only detects explicitly listed patterns (`Agent F1 = 0.1250`, `Customer F1 = 0.9286` on Profanity; `5` FP + `13` FN on Compliance), demonstrating why ML and LLM approaches outperform static rules on unseen domain phrasing.
-- **ML Template-Grouped 5-Fold CV (Generalization to Unseen Templates):** Profanity `F1 = 0.6667`, Compliance `F1 = 0.6897` (detailed in [technical_report.pdf](./reports/technical_report.pdf)).
+- **ML Template-Grouped 5-Fold CV:** Holds out entire normalized conversation templates across folds (`16` unique templates) to measure ML generalization to completely unseen phrasing (details in [technical_report.pdf](./reports/technical_report.pdf)).
 
 ---
 
