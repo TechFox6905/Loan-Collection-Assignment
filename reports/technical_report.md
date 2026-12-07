@@ -2,7 +2,8 @@
 
 **Project:** `call-analyzer` — Automated Profanity & Privacy Compliance Auditing  
 **Dataset:** 100 Loan Collection Call Transcripts (`CALL_0001.json`–`CALL_0100.json`, 790 Utterances)  
-**Approaches Evaluated:** Rule-Based (Regex), Machine Learning (TF-IDF + Calibrated Linear Models), and Large Language Model (`gemini-3.5-flash-lite`)
+**Approaches Evaluated:** Rule-Based (Regex), Machine Learning (TF-IDF + Calibrated Linear Models), and Large Language Model (`gemini-3.5-flash-lite`)  
+**Deployed Streamlit App:** https://loan-collection-assignment-l3qdprd98nnrnpyim383up.streamlit.app/
 
 ---
 
@@ -29,7 +30,7 @@ All six pipelines (2 tasks × 3 approaches) implement a unified interface return
 ### Key Architectural Components
 - **Ingestion & Validation (`loader.py`, `schemas.py`):** Validates every uploaded or batch JSON array against `{speaker ∈ {Agent, Customer}, text ≠ "", 0 ≤ stime ≤ etime}`, raising a typed `CallLoadError` on malformed inputs.
 - **Unified Output Contract (`DetectionResult`):** Standardizes `present` (`bool` / `"Present"` vs. `"Not Present"`), `speakers`, `snippets` (`utterance_index`, `speaker`, `text`, `stime`, `etime`, `reason`), calibrated `confidence` in `[0.0, 1.0]` representing confidence in the predicted verdict, `latency_ms`, and operational `metadata` (rule IDs, probabilities, token counts, USD cost).
-- **Interactive UI (`app/streamlit_app.py`):** Wraps all six pipelines behind file upload / sample selection, caching `.joblib` ML artifacts via `@st.cache_resource` and resolving Gemini keys from sidebar input, `st.secrets`, or `.env`.
+- **Interactive UI (`app/streamlit_app.py`):** Wraps all six pipelines behind file upload / sample selection, caching `.joblib` ML artifacts via `@st.cache_resource` and resolving Gemini keys from sidebar input, `st.secrets`, or `.env`. Live deployment at https://loan-collection-assignment-l3qdprd98nnrnpyim383up.streamlit.app/.
 
 ---
 

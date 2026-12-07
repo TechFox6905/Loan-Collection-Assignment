@@ -1,5 +1,7 @@
 # Call Analyzer – Loan Collection Conversation Analysis
 
+**Live Streamlit App:** https://loan-collection-assignment-l3qdprd98nnrnpyim383up.streamlit.app/
+
 Automated NLP analysis pipeline and interactive Streamlit application for auditing loan-collection transcripts across two compliance tasks and three distinct detection paradigms:
 
 1. **Task 1 — Profanity & Abusive Language Detection:** Flags profane or abusive utterances and attributes them strictly to **Agent**, **Customer**, or both.
@@ -120,6 +122,8 @@ uv run pytest -v
 ---
 
 ## Running & Deploying the Streamlit App
+
+- **Live Deployed App:** https://loan-collection-assignment-l3qdprd98nnrnpyim383up.streamlit.app/
 
 ### Run Locally
 ```bash
